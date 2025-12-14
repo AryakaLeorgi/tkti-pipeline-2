@@ -78,7 +78,7 @@ class ErrorClassifier:
             self.priority_model is not None
         ])
     
-    def compare_models(self, texts: list, labels: list, task_name: str = "category"):
+    def compare_models(self, texts: list, labels: list, task_name: str = "category", show_confusion_matrix: bool = True):
         """
         Compare all available models and return performance metrics.
         
@@ -86,6 +86,7 @@ class ErrorClassifier:
             texts: List of text samples
             labels: List of corresponding labels
             task_name: Name of the classification task
+            show_confusion_matrix: Whether to display confusion matrix for each model
             
         Returns:
             Dict with model names and their scores
@@ -101,10 +102,14 @@ class ErrorClassifier:
         
         print(f"Training samples: {len(X_train)}, Test samples: {len(X_test)}")
         
+        # Get unique labels for confusion matrix
+        unique_labels = sorted(list(set(labels)))
+        
         results = {}
         best_score = 0
         best_model_name = None
         best_pipeline = None
+        confusion_matrices = {}
         
         for model_name, model_fn in AVAILABLE_MODELS.items():
             print(f"\n--- {model_name.upper()} ---")
@@ -127,6 +132,10 @@ class ErrorClassifier:
             cv_mean = cv_scores.mean()
             cv_std = cv_scores.std()
             
+            # Confusion Matrix
+            cm = confusion_matrix(y_test, y_pred, labels=unique_labels)
+            confusion_matrices[model_name] = cm
+            
             print(f"Test Accuracy: {accuracy:.2%}")
             print(f"Cross-Val Accuracy: {cv_mean:.2%} (+/- {cv_std:.2%})")
             
@@ -134,7 +143,8 @@ class ErrorClassifier:
                 "test_accuracy": accuracy,
                 "cv_mean": cv_mean,
                 "cv_std": cv_std,
-                "pipeline": pipeline
+                "pipeline": pipeline,
+                "confusion_matrix": cm
             }
             
             # Track best model
@@ -156,7 +166,75 @@ class ErrorClassifier:
         
         print("-" * 60)
         
+        # Display confusion matrices
+        if show_confusion_matrix:
+            self._display_confusion_matrices(results, unique_labels, task_name)
+        
         return results, best_model_name, best_pipeline
+    
+    def _display_confusion_matrices(self, results: dict, labels: list, task_name: str):
+        """
+        Display confusion matrices for all models in ASCII format.
+        
+        Args:
+            results: Dict with model results including confusion matrices
+            labels: List of class labels
+            task_name: Name of the classification task
+        """
+        print(f"\n{'='*80}")
+        print(f"CONFUSION MATRICES - {task_name}")
+        print(f"{'='*80}")
+        print("(Rows = Actual, Columns = Predicted)")
+        print("Diagonal values = Correct predictions ✓")
+        
+        # Shorten labels for display if needed
+        short_labels = []
+        for lbl in labels:
+            if isinstance(lbl, bool):
+                short_labels.append("Yes" if lbl else "No")
+            elif isinstance(lbl, str) and len(lbl) > 10:
+                short_labels.append(lbl[:8] + "..")
+            else:
+                short_labels.append(str(lbl))
+        
+        for model_name in sorted(results.keys(), key=lambda x: results[x]['cv_mean'], reverse=True):
+            cm = results[model_name]["confusion_matrix"]
+            acc = results[model_name]["test_accuracy"]
+            cv_mean = results[model_name]["cv_mean"]
+            
+            print(f"\n┌{'─'*60}┐")
+            print(f"│ {model_name.upper():<40} Acc: {acc:.1%} (CV: {cv_mean:.1%}) │")
+            print(f"├{'─'*60}┤")
+            
+            # Header row
+            header = "│ Actual\\Pred │"
+            for lbl in short_labels:
+                header += f" {lbl:>8} │"
+            print(header)
+            print(f"├{'─'*13}┼" + "┼".join(["─"*10 for _ in short_labels]) + "┤")
+            
+            # Data rows
+            for i, (row, actual_lbl) in enumerate(zip(cm, short_labels)):
+                row_str = f"│ {actual_lbl:>11} │"
+                for j, val in enumerate(row):
+                    if i == j:  # Diagonal (correct predictions)
+                        row_str += f" {val:>6} ✓ │"
+                    else:
+                        row_str += f" {val:>8} │" if val > 0 else f" {'·':>8} │"
+                print(row_str)
+            
+            print(f"└{'─'*13}┴" + "┴".join(["─"*10 for _ in short_labels]) + "┘")
+            
+            # Per-class metrics
+            print(f"\n  Per-class Performance:")
+            for i, lbl in enumerate(labels):
+                tp = cm[i, i]
+                fn = cm[i, :].sum() - tp  # false negatives
+                fp = cm[:, i].sum() - tp  # false positives
+                precision = tp / (tp + fp) if (tp + fp) > 0 else 0
+                recall = tp / (tp + fn) if (tp + fn) > 0 else 0
+                f1 = 2 * precision * recall / (precision + recall) if (precision + recall) > 0 else 0
+                print(f"    {str(lbl):<20} Precision: {precision:.1%}  Recall: {recall:.1%}  F1: {f1:.1%}")
     
     def train(self, training_data: list, compare_all: bool = True):
         """
