@@ -19,6 +19,10 @@ from sklearn.pipeline import Pipeline
 from sklearn.model_selection import train_test_split, cross_val_score
 from sklearn.metrics import classification_report, accuracy_score, confusion_matrix
 import numpy as np
+import matplotlib
+matplotlib.use('Agg')  # Use non-interactive backend for server
+import matplotlib.pyplot as plt
+import seaborn as sns
 
 # Model file paths
 MODEL_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -235,7 +239,153 @@ class ErrorClassifier:
                 recall = tp / (tp + fn) if (tp + fn) > 0 else 0
                 f1 = 2 * precision * recall / (precision + recall) if (precision + recall) > 0 else 0
                 print(f"    {str(lbl):<20} Precision: {precision:.1%}  Recall: {recall:.1%}  F1: {f1:.1%}")
+        
+        # Generate heatmap PNGs
+        self._generate_heatmap_pngs(results, labels, task_name)
     
+    def _generate_heatmap_pngs(self, results: dict, labels: list, task_name: str):
+        """
+        Generate heatmap confusion matrix PNG images for each model.
+        
+        Args:
+            results: Dict with model results including confusion matrices
+            labels: List of class labels
+            task_name: Name of the classification task
+        """
+        # Create output directory
+        output_dir = os.path.join(MODEL_DIR, "confusion_matrices")
+        os.makedirs(output_dir, exist_ok=True)
+        
+        # Clean task name for filename
+        task_clean = task_name.lower().replace(" ", "_").replace("-", "_")
+        
+        # Shorten labels for display
+        display_labels = []
+        for lbl in labels:
+            if isinstance(lbl, bool):
+                display_labels.append("Fixable" if lbl else "Not Fixable")
+            elif isinstance(lbl, str):
+                # Make labels more readable
+                display_labels.append(lbl.replace("_", " ").title())
+            else:
+                display_labels.append(str(lbl))
+        
+        print(f"\n📊 Generating Heatmap PNGs...")
+        
+        # Sort models by performance
+        sorted_models = sorted(results.keys(), key=lambda x: results[x]['cv_mean'], reverse=True)
+        
+        for rank, model_name in enumerate(sorted_models, 1):
+            cm = results[model_name]["confusion_matrix"]
+            acc = results[model_name]["test_accuracy"]
+            cv_mean = results[model_name]["cv_mean"]
+            
+            # Create figure
+            fig, ax = plt.subplots(figsize=(10, 8))
+            
+            # Create heatmap
+            sns.heatmap(
+                cm, 
+                annot=True, 
+                fmt='d', 
+                cmap='Blues',
+                xticklabels=display_labels,
+                yticklabels=display_labels,
+                ax=ax,
+                cbar_kws={'label': 'Count'},
+                annot_kws={'size': 12, 'weight': 'bold'}
+            )
+            
+            # Style
+            ax.set_xlabel('Predicted Label', fontsize=12, fontweight='bold')
+            ax.set_ylabel('Actual Label', fontsize=12, fontweight='bold')
+            
+            # Title with metrics
+            best_marker = " ★ BEST" if rank == 1 else ""
+            ax.set_title(
+                f'{model_name.upper()}{best_marker}\n'
+                f'Test Accuracy: {acc:.1%} | Cross-Val: {cv_mean:.1%}',
+                fontsize=14, 
+                fontweight='bold',
+                pad=20
+            )
+            
+            # Rotate labels
+            plt.xticks(rotation=45, ha='right')
+            plt.yticks(rotation=0)
+            
+            # Tight layout
+            plt.tight_layout()
+            
+            # Save PNG
+            filename = f"{task_clean}_{model_name}.png"
+            filepath = os.path.join(output_dir, filename)
+            plt.savefig(filepath, dpi=150, bbox_inches='tight', facecolor='white')
+            plt.close(fig)
+            
+            print(f"   ✅ Saved: {filename}")
+        
+        # Generate combined comparison image
+        self._generate_combined_heatmap(results, labels, display_labels, task_name, output_dir)
+        
+        print(f"\n📁 All heatmaps saved to: {output_dir}")
+    
+    def _generate_combined_heatmap(self, results: dict, labels: list, display_labels: list, task_name: str, output_dir: str):
+        """Generate a combined image with all model confusion matrices."""
+        
+        sorted_models = sorted(results.keys(), key=lambda x: results[x]['cv_mean'], reverse=True)
+        n_models = len(sorted_models)
+        
+        # Create figure with subplots
+        fig, axes = plt.subplots(2, 3, figsize=(18, 12))
+        axes = axes.flatten()
+        
+        for idx, model_name in enumerate(sorted_models):
+            if idx >= 6:  # Max 6 models
+                break
+                
+            cm = results[model_name]["confusion_matrix"]
+            acc = results[model_name]["test_accuracy"]
+            cv_mean = results[model_name]["cv_mean"]
+            ax = axes[idx]
+            
+            # Create heatmap
+            sns.heatmap(
+                cm, 
+                annot=True, 
+                fmt='d', 
+                cmap='Blues',
+                xticklabels=display_labels,
+                yticklabels=display_labels,
+                ax=ax,
+                cbar=False,
+                annot_kws={'size': 9}
+            )
+            
+            best_marker = " ★" if idx == 0 else ""
+            ax.set_title(f'{model_name.upper()}{best_marker}\nAcc: {acc:.1%} (CV: {cv_mean:.1%})', fontsize=10, fontweight='bold')
+            ax.set_xlabel('Predicted', fontsize=8)
+            ax.set_ylabel('Actual', fontsize=8)
+            ax.tick_params(axis='both', labelsize=7)
+            plt.setp(ax.xaxis.get_majorticklabels(), rotation=45, ha='right')
+        
+        # Hide unused subplots
+        for idx in range(n_models, 6):
+            axes[idx].axis('off')
+        
+        # Main title
+        fig.suptitle(f'Model Comparison - {task_name}', fontsize=16, fontweight='bold', y=1.02)
+        
+        plt.tight_layout()
+        
+        # Save
+        task_clean = task_name.lower().replace(" ", "_").replace("-", "_")
+        filepath = os.path.join(output_dir, f"{task_clean}_comparison.png")
+        plt.savefig(filepath, dpi=150, bbox_inches='tight', facecolor='white')
+        plt.close(fig)
+        
+        print(f"   ✅ Saved: {task_clean}_comparison.png (combined)")
+
     def train(self, training_data: list, compare_all: bool = True):
         """
         Train all classification models.
