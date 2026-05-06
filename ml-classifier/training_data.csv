@@ -1,0 +1,2001 @@
+text,category,fixable,priority
+SyntaxError: Unexpected token '}' at line 45,syntax_error,True,high
+error: expected ';' before '}' token,syntax_error,True,high
+ParseError: Missing closing bracket,syntax_error,True,high
+SyntaxError: invalid syntax at line 23,syntax_error,True,high
+Unexpected end of JSON input,syntax_error,True,high
+error TS2304: Cannot find name 'foo',syntax_error,True,high
+ESLint: Parsing error unexpected token,syntax_error,True,high
+SyntaxError: Unexpected identifier,syntax_error,True,high
+SyntaxError: Unexpected string,syntax_error,True,high
+SyntaxError: missing ) after argument list,syntax_error,True,high
+SyntaxError: missing : after property id,syntax_error,True,high
+SyntaxError: Unexpected token ILLEGAL,syntax_error,True,high
+"error: expected expression before ','",syntax_error,True,high
+IndentationError: expected an indented block,syntax_error,True,high
+IndentationError: unexpected indent,syntax_error,True,high
+SyntaxError: Unterminated string constant,syntax_error,True,high
+error: missing semicolon at end of statement,syntax_error,True,high
+SyntaxError: Invalid or unexpected token,syntax_error,True,high
+"ParseError: syntax error, unexpected T_STRING",syntax_error,True,high
+error TS1005: ';' expected,syntax_error,True,high
+SyntaxError: missing } after function body,syntax_error,True,high
+error: expected '=' before ';' token,syntax_error,True,high
+SyntaxError: Unexpected token '<',syntax_error,True,high
+error: unrecognized token near '}',syntax_error,True,high
+SyntaxError: missing variable name,syntax_error,True,high
+error TS2322: Type mismatch,syntax_error,True,high
+SyntaxError: redeclaration of formal parameter,syntax_error,True,medium
+error: missing closing parenthesis,syntax_error,True,high
+ParseError: Adjacent JSX elements must be wrapped,syntax_error,True,high
+SyntaxError: Unexpected keyword 'return',syntax_error,True,high
+error: unterminated comment,syntax_error,True,high
+"SyntaxError: expected property name, got '}'",syntax_error,True,high
+error TS2339: Property does not exist on type,syntax_error,True,high
+SyntaxError: Duplicate parameter name not allowed,syntax_error,True,medium
+error: parse error near unexpected token,syntax_error,True,high
+SyntaxError: Unexpected reserved word,syntax_error,True,high
+"error: missing ',' between elements",syntax_error,True,high
+SyntaxError: Illegal return statement,syntax_error,True,high
+error TS1109: Expression expected,syntax_error,True,high
+"SyntaxError: expected expression, got '}'",syntax_error,True,high
+error: missing template body,syntax_error,True,high
+SyntaxError: Illegal continue statement,syntax_error,True,high
+error TS2365: Operator '+' cannot be applied,syntax_error,True,high
+SyntaxError: Unexpected end of input,syntax_error,True,high
+error: invalid character in identifier,syntax_error,True,high
+SyntaxError: rest parameter may not have a default,syntax_error,True,medium
+error TS2551: Property 'lenght' does not exist. Did you mean 'length'?,syntax_error,True,high
+SyntaxError: identifier starts immediately after numeric literal,syntax_error,True,high
+error: expected unqualified-id,syntax_error,True,high
+SyntaxError: malformed arrow function parameter list,syntax_error,True,high
+error TS2345: Argument of type 'string' is not assignable,syntax_error,True,high
+SyntaxError: Unexpected token 'else',syntax_error,True,high
+error: 'class' does not name a type,syntax_error,True,high
+SyntaxError: missing : in conditional expression,syntax_error,True,high
+"error TS2554: Expected 2 arguments, but got 1",syntax_error,True,high
+SyntaxError: octal literals are not allowed,syntax_error,True,medium
+error: 'break' statement not in loop,syntax_error,True,high
+SyntaxError: getter must not have any formal parameters,syntax_error,True,medium
+error TS2307: Cannot find module,syntax_error,True,high
+SyntaxError: 'super' keyword is only allowed in methods,syntax_error,True,high
+TypeError: Cannot read property 'length' of undefined,runtime_error,True,high
+ReferenceError: myVariable is not defined,runtime_error,True,high
+TypeError: .tset is not a function,runtime_error,True,high
+TypeError: .test is not a function,runtime_error,True,high
+TypeError: null is not an object,runtime_error,True,high
+NameError: name 'undefined_var' is not defined,runtime_error,True,high
+AttributeError: 'NoneType' object has no attribute,runtime_error,True,high
+Uncaught TypeError: x.map is not a function,runtime_error,True,high
+Error: Cannot call method on undefined,runtime_error,True,high
+TypeError: undefined is not a function,runtime_error,True,high
+TypeError: Cannot read properties of null,runtime_error,True,high
+ReferenceError: x is not defined at line 15,runtime_error,True,high
+TypeError: Cannot convert undefined to object,runtime_error,True,high
+TypeError: object is not iterable,runtime_error,True,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+TypeError: 'str' object is not callable,runtime_error,True,high
+ValueError: invalid literal for int() with base 10,runtime_error,True,high
+TypeError: Cannot set property of undefined,runtime_error,True,high
+ReferenceError: document is not defined,runtime_error,True,high
+TypeError: .forEach is not a function,runtime_error,True,high
+IndexError: list index out of range,runtime_error,True,high
+TypeError: unsupported operand type(s),runtime_error,True,high
+KeyError: 'missing_key' not found,runtime_error,True,high
+TypeError: .push is not a function,runtime_error,True,high
+AttributeError: object has no attribute 'append',runtime_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+TypeError: .split is not a function,runtime_error,True,high
+TypeError: Cannot destructure property,runtime_error,True,high
+Uncaught ReferenceError: React is not defined,runtime_error,True,high
+TypeError: .includes is not a function,runtime_error,True,high
+TypeError: /[A-Z]/.tset is not a function at validatePassword,runtime_error,True,high
+TypeError: regex.tset is not a function,runtime_error,True,high
+Runtime Error: method tset does not exist,runtime_error,True,high
+Uncaught TypeError: pattern.tset is not a function,runtime_error,True,high
+Error: .tset is not a valid method on RegExp,runtime_error,True,high
+TypeError: Cannot access 'x' before initialization,runtime_error,True,high
+ReferenceError: window is not defined,runtime_error,True,high
+TypeError: .reduce is not a function,runtime_error,True,high
+TypeError: Assignment to constant variable,runtime_error,True,high
+TypeError: .find is not a function on array,runtime_error,True,high
+Uncaught TypeError: .filter is not a function,runtime_error,True,high
+ReferenceError: process is not defined,runtime_error,True,high
+TypeError: Cannot read property 'id' of null,runtime_error,True,high
+Error: .tset method not found on regular expression,runtime_error,True,high
+TypeError: /[a-z]/.tset is not a function,runtime_error,True,high
+TypeError: String.tset is not a function,runtime_error,True,high
+TypeError: .tset is undefined in regex object,runtime_error,True,high
+Error: regexp.tset is not a function at line 35,runtime_error,True,high
+TypeError: /\d+/.tset is not a function,runtime_error,True,high
+Uncaught TypeError: validator.tset is not a function,runtime_error,True,high
+TypeError: password regex .tset method undefined,runtime_error,True,high
+Error: .tset() called on RegExp but tset is not defined,runtime_error,True,high
+TypeError: Cannot call tset on regex pattern,runtime_error,True,high
+"TypeError: .tset is misspelled, did you mean .test?",runtime_error,True,high
+ReferenceError: tset is not defined,runtime_error,True,high
+TypeError: Object.tset is not a function,runtime_error,True,high
+"Error: method 'tset' not found, typo for 'test'?",runtime_error,True,high
+TypeError: .toSting is not a function,runtime_error,True,high
+TypeError: .lenght is not a property,runtime_error,True,high
+"TypeError: .vlaue is not a property, did you mean .value?",runtime_error,True,high
+AssertionError: Expected true but got false,test_failure,True,high
+FAIL: test_user_login - assertion failed,test_failure,True,high
+Test failed: expected 5 but received 4,test_failure,True,medium
+1 failing test in auth.test.js,test_failure,True,high
+jest test suite failed with 2 errors,test_failure,True,high
+"Expected: 200, Received: 404",test_failure,True,medium
+Error: Timeout - Async callback not invoked within 5000ms,test_failure,True,medium
+AssertionError: expected 'hello' to equal 'world',test_failure,True,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,high
+expect(received).toBe(expected) // Object.is equality,test_failure,True,high
+✗ should return user data - Expected object to have property,test_failure,True,high
+Error: expect(jest.fn()).toHaveBeenCalled(),test_failure,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+TypeError: /[A-Z]/.tset is not a function at UserAuth.validatePassword,test_failure,True,high
+"Ran 5 tests, 1 failed, 4 passed",test_failure,True,high
+FAIL src/components/Button.test.js,test_failure,True,high
+✕ renders correctly (12 ms),test_failure,True,high
+Expected: null Received: undefined,test_failure,True,medium
+Snapshot does not match stored snapshot,test_failure,True,medium
+expect(element).toBeInTheDocument() - element not found,test_failure,True,high
+"AssertionError: expected [] to deeply equal [1, 2, 3]",test_failure,True,high
+Test suite failed to run - Cannot find module,test_failure,True,high
+● Test suite failed to run at src/App.test.js,test_failure,True,high
+FAIL: test_password_validation - TypeError,test_failure,True,high
+Expected output: 'valid' Actual output: 'invalid',test_failure,True,high
+Unit test failed: assert_equal returned false,test_failure,True,high
+Error in test: TypeError .tset is not a function in auth.js,test_failure,True,high
+Test Error: validatePassword threw TypeError,test_failure,True,high
+Assertion failed at line 41 in test.js,test_failure,True,high
+"FAILURES!!! Tests run: 10, Failures: 1",test_failure,True,high
+✗ FAIL: Password validation should accept valid passwords,test_failure,True,high
+npm test failed with exit code 1,test_failure,True,high
+node test.js exited with error code 1,test_failure,True,high
+Running UserAuth Unit Tests... 1 test failed,test_failure,True,high
+Test exited with failure - see output above,test_failure,True,high
+TypeError: /[A-Z]/.tset is not a function at UserAuth,test_failure,True,high
+Test failed: .tset is not a function error in validatePassword,test_failure,True,high
+FAIL: validatePassword test - TypeError .tset,test_failure,True,high
+test/auth.test.js: TypeError regex.tset is not a function,test_failure,True,high
+Running UserAuth Unit Tests - Error: .tset undefined,test_failure,True,high
+✗ PASS: Valid email should pass validation,test_failure,True,high
+✗ FAIL: Invalid email should fail validation,test_failure,True,high
+Test 3 failed: regex.tset is not defined,test_failure,True,high
+Authentication module test failed at line 35,test_failure,True,high
+"UserAuth test suite: 2 passed, 1 failed",test_failure,True,high
+TypeError in test: password validation .tset error,test_failure,True,high
+FAIL auth.js line 35: /[A-Z]/.tset is not a function,test_failure,True,high
+Test runner exited with code 1 due to TypeError,test_failure,True,high
+auth.js:35 TypeError: .tset is not a function,test_failure,True,high
+validatePassword test failed with tset error,test_failure,True,high
+"Unit tests: 4/5 passed, 1 failed due to typo",test_failure,True,high
+mocha test failed: .tset method not found,test_failure,True,high
+chai assertion error in password validation test,test_failure,True,high
+jest FAIL: src/auth.js TypeError,test_failure,True,high
+pytest failed: assert password_valid == True,test_failure,True,high
+rspec failure: expected .test but got .tset,test_failure,True,high
+Test failure at UserAuth.validatePassword line 35,test_failure,True,high
+npm run test returned non-zero exit code,test_failure,True,high
+Build failed: test phase terminated with errors,test_failure,True,high
+CI test stage failed - see test output for details,test_failure,True,high
+npm ERR! 404 Not Found - package-name@1.0.0,dependency_error,False,high
+ERESOLVE unable to resolve dependency tree,dependency_error,False,high
+pip install failed: No matching distribution found,dependency_error,False,medium
+npm WARN deprecated package has known vulnerabilities,dependency_error,False,low
+ModuleNotFoundError: No module named 'missing_package',dependency_error,False,high
+gyp ERR! build error during npm install,dependency_error,False,high
+Could not resolve dependency: peer react@18 from package,dependency_error,False,medium
+npm ERR! code ENOENT - missing package.json,dependency_error,False,high
+npm WARN peer dep missing: typescript@>=4.0,dependency_error,False,medium
+Cannot find module 'express' from 'server.js',dependency_error,False,high
+ImportError: cannot import name 'Flask' from 'flask',dependency_error,False,high
+npm ERR! peer dep missing: webpack,dependency_error,False,medium
+Package 'libssl-dev' has no installation candidate,dependency_error,False,high
+npm ERR! code E401 Unauthorized - authentication required,dependency_error,False,high
+Error: Cannot find module '@babel/core',dependency_error,False,high
+pip: No such option: --user on externally managed environment,dependency_error,False,high
+npm ERR! code ELIFECYCLE,dependency_error,False,high
+yarn install failed: Project not found,dependency_error,False,high
+npm ERR! code EACCES permission denied,dependency_error,False,high
+Could not find a version that satisfies the requirement,dependency_error,False,high
+npm audit found 15 moderate severity vulnerabilities,dependency_error,False,medium
+Error: getaddrinfo ENOTFOUND registry.npmjs.org,dependency_error,False,high
+npm ERR! cb() never called during npm install,dependency_error,False,high
+The engine 'node' is incompatible with this module,dependency_error,False,medium
+npm WARN npm does not support Node.js v10,dependency_error,False,medium
+npm ERR! code EINTEGRITY - sha512 integrity check failed,dependency_error,False,high
+Error: unable to access npm registry - network error,dependency_error,False,high
+pip install error: Could not install packages due to OSError,dependency_error,False,high
+npm install exited with code 1 - dependency conflict,dependency_error,False,high
+requirements.txt: Package version conflict detected,dependency_error,False,medium
+npm ERR! Missing required argument #1,dependency_error,False,high
+pip: ERROR: No matching distribution found for package,dependency_error,False,high
+npm ERR! notarget No matching version found,dependency_error,False,high
+Error installing gems: bundle install failed,dependency_error,False,high
+composer install failed: Your requirements could not be resolved,dependency_error,False,high
+cargo build failed: package not found in registry,dependency_error,False,high
+go get: module not found,dependency_error,False,high
+maven dependency resolution failed,dependency_error,False,high
+gradle sync failed: could not resolve dependencies,dependency_error,False,high
+nuget restore failed: package not found,dependency_error,False,high
+pod install failed: dependency conflict,dependency_error,False,high
+apt-get install failed: package not available,dependency_error,False,high
+brew install failed: formula not found,dependency_error,False,medium
+npm ERR! ENOTEMPTY: directory not empty,dependency_error,False,medium
+pip install --upgrade failed due to permission error,dependency_error,False,high
+npm ERR! gyp ERR! find Python failed,dependency_error,False,high
+yarn add failed: ESOCKETTIMEDOUT,dependency_error,False,medium
+npm install stuck at idealTree buildDeps,dependency_error,False,medium
+pip: externally-managed-environment error,dependency_error,False,high
+npm ERR! code ETARGET - version not found in registry,dependency_error,False,high
+Package restored with 1 error: dependency mismatch,dependency_error,False,high
+npm ERR! code ENOTCACHED offline mode,dependency_error,False,medium
+pip wheel failed: build error,dependency_error,False,high
+npm outdated: 5 packages need update,dependency_error,False,low
+yarn.lock conflicts detected during install,dependency_error,False,medium
+npm ci failed: package-lock.json mismatch,dependency_error,False,high
+pip install failed: legacy setup.py install,dependency_error,False,high
+npm ERR! code EPROTO protocol error,dependency_error,False,medium
+Package manager conflict: both npm and yarn detected,dependency_error,False,medium
+npm install failed during postinstall script,dependency_error,False,high
+Error: Missing required environment variable DATABASE_URL,config_error,False,high
+ConfigurationError: Invalid config file format,config_error,False,high
+Error: PORT is not defined in .env file,config_error,False,medium
+"ENOENT: no such file or directory, open 'config.json'",config_error,False,medium
+Error reading config: YAML parse error,config_error,False,medium
+Invalid credentials in settings.json,config_error,False,high
+Missing API_KEY in environment variables,config_error,False,high
+Error: SECRET_KEY must be set,config_error,False,high
+Invalid JSON in configuration file,config_error,False,medium
+Config validation failed: 'port' must be a number,config_error,False,medium
+Error: Required config key 'redis.host' not found,config_error,False,high
+FATAL: password authentication failed for user,config_error,False,high
+Error: JENKINS_HOME not set,config_error,False,high
+Cannot read property 'apiKey' of undefined in config,config_error,False,high
+Environment variable AWS_ACCESS_KEY_ID not set,config_error,False,high
+Error: MONGODB_URI environment variable is required,config_error,False,high
+Configuration file .env not found,config_error,False,high
+Error: Invalid configuration - 'host' is required,config_error,False,high
+Failed to load config from environment,config_error,False,high
+ConfigError: Missing 'database' section in config.yml,config_error,False,high
+Error: JWT_SECRET environment variable not defined,config_error,False,high
+REDIS_URL must be set for production,config_error,False,high
+Error parsing docker-compose.yml: invalid syntax,config_error,False,medium
+Failed to read .npmrc - permission denied,config_error,False,medium
+tsconfig.json: Property 'compilerOptions' is required,config_error,False,high
+webpack.config.js: Invalid configuration object,config_error,False,high
+Error: GOOGLE_APPLICATION_CREDENTIALS not set,config_error,False,high
+.env.local: Syntax error at line 15,config_error,False,medium
+"Error: NODE_ENV must be 'development', 'production', or 'test'",config_error,False,medium
+Config Error: SSL certificate path not found,config_error,False,high
+Error: Missing required field 'version' in package.json,config_error,False,medium
+GITHUB_TOKEN not configured in Jenkins credentials,config_error,False,high
+Error: SMTP_HOST configuration is missing,config_error,False,medium
+Apache: Invalid configuration directive 'ServerName',config_error,False,high
+nginx: configuration file test failed,config_error,False,high
+Kubernetes: ConfigMap not found,config_error,False,high
+Docker: invalid reference format in image name,config_error,False,high
+Error: STRIPE_SECRET_KEY is required,config_error,False,high
+Firebase: Project ID not specified in config,config_error,False,high
+AWS CLI: Unable to locate credentials,config_error,False,high
+Error: Terraform state bucket not configured,config_error,False,high
+GCP: Application Default Credentials not found,config_error,False,high
+Ansible: vault password file not found,config_error,False,high
+Error: SSH key not configured for deployment,config_error,False,high
+CircleCI: Missing required environment variable,config_error,False,high
+GitHub Actions: Secret not found,config_error,False,high
+Azure: Service principal credentials invalid,config_error,False,high
+Heroku: Config var missing,config_error,False,high
+Vercel: Environment variable not set,config_error,False,high
+Netlify: Build settings misconfigured,config_error,False,medium
+Error: Database connection string format invalid,config_error,False,high
+Prisma: DATABASE_URL not found in environment,config_error,False,high
+Error: RABBITMQ_URL configuration missing,config_error,False,high
+Sentry: DSN not configured,config_error,False,medium
+New Relic: License key not set,config_error,False,medium
+ETIMEDOUT: connection timed out to api.example.com,network_error,False,medium
+ECONNREFUSED: Connection refused at localhost:5432,network_error,False,high
+fetch failed: NetworkError when attempting to fetch resource,network_error,False,medium
+Error: getaddrinfo ENOTFOUND unknown-host.com,network_error,False,medium
+SSLError: certificate verify failed,network_error,False,high
+EHOSTUNREACH: No route to host,network_error,False,medium
+socket hang up during HTTP request,network_error,False,medium
+Error: connect ECONNRESET 192.168.1.1:443,network_error,False,medium
+RequestError: Error: read ECONNRESET,network_error,False,medium
+Error: ENOTFOUND: getaddrinfo failed for hostname,network_error,False,medium
+504 Gateway Time-out nginx,network_error,False,medium
+502 Bad Gateway - upstream prematurely closed connection,network_error,False,medium
+Error: self signed certificate in certificate chain,network_error,False,high
+DNS lookup failed: SERVFAIL,network_error,False,medium
+net::ERR_CONNECTION_REFUSED,network_error,False,medium
+ECONNABORTED: timeout of 30000ms exceeded,network_error,False,medium
+Error: Client network socket disconnected,network_error,False,medium
+503 Service Temporarily Unavailable,network_error,False,high
+Error: HPE_INVALID_HEADER_TOKEN in HTTP parsing,network_error,False,medium
+Request failed with status code 502,network_error,False,medium
+ENETUNREACH: Network is unreachable,network_error,False,high
+Error: unable to verify the first certificate,network_error,False,high
+FetchError: request to https://api.example.com failed,network_error,False,medium
+Connection reset by peer,network_error,False,medium
+Error: EPROTO SSL routines:ssl3_get_record:wrong version,network_error,False,high
+No internet connection available,network_error,False,high
+EADDRINUSE: address already in use :::3000,network_error,False,medium
+Proxy error: Could not proxy request,network_error,False,medium
+curl: (7) Failed to connect to host port 443,network_error,False,medium
+HTTP Error 500: Internal Server Error,network_error,False,medium
+unable to access 'https://github.com': Connection timed out,network_error,False,medium
+Error: TLS handshake timeout,network_error,False,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+SSH: Connection refused on port 22,network_error,False,high
+Error: EPIPE write after end,network_error,False,medium
+HTTP 429: Too Many Requests - rate limited,network_error,False,medium
+WebSocket connection failed: handshake error,network_error,False,medium
+gRPC error: UNAVAILABLE - service unavailable,network_error,False,high
+Error: CORS policy blocked request,network_error,False,medium
+HTTP 401 Unauthorized: invalid credentials,network_error,False,high
+HTTP 403 Forbidden: access denied,network_error,False,high
+SOCKS proxy connection error,network_error,False,medium
+VPN connection dropped during request,network_error,False,medium
+Load balancer health check failed,network_error,False,high
+CDN origin server not responding,network_error,False,high
+Redis connection refused: ECONNREFUSED,network_error,False,high
+MongoDB: failed to connect to server,network_error,False,high
+PostgreSQL: could not connect to server,network_error,False,high
+MySQL: Lost connection to server during query,network_error,False,high
+Elasticsearch: connection timed out,network_error,False,high
+Kafka: broker not available,network_error,False,high
+RabbitMQ: connection closed unexpectedly,network_error,False,high
+S3: bucket not accessible from network,network_error,False,high
+AWS API: request timed out,network_error,False,medium
+Azure: unable to reach storage endpoint,network_error,False,high
+ERESOLVE unable to resolve dependency tree for lodash,dependency_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+Apache: Invalid configuration directive 'database',config_error,False,high
+gyp ERR! build error during npm install eslint,dependency_error,False,high
+curl: (7) Failed to connect to github.com port 443,network_error,False,high
+Error: DATABASE_URL is not defined in .env file,config_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+ECONNREFUSED: Connection refused at db.internal:3306,network_error,False,medium
+Error: Cannot find module '@babel/django',dependency_error,False,high
+ReferenceError: x is not defined,runtime_error,True,medium
+TypeError: 'dict' object is not callable,runtime_error,True,medium
+Kubernetes: ConfigMap apiKey not found,config_error,False,medium
+ImportError: cannot import name 'Controller' from 'webpack',dependency_error,False,medium
+npm WARN deprecated react@0.9.1 has known vulnerabilities,dependency_error,False,medium
+ReferenceError: user is not defined,runtime_error,True,high
+AssertionError: Expected true but got false,test_failure,True,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,high
+502 Bad Gateway - upstream prematurely closed connection to localhost,network_error,False,high
+Snapshot does not match stored snapshot for Card,test_failure,True,high
+npm WARN deprecated react@18.2.0 has known vulnerabilities,dependency_error,False,high
+SSH: Connection refused on port 8080,network_error,False,high
+npm ERR! code ETARGET - version latest not found in registry,dependency_error,False,medium
+Error: connect ECONNRESET 172.16.0.2:3306,network_error,False,medium
+Error: MONGODB_URI is not defined in .env file,config_error,False,high
+ESLint: Parsing error unexpected token function,syntax_error,True,medium
+SyntaxError: invalid syntax at line 621,syntax_error,True,high
+20 failing test in utils.test.js,test_failure,True,medium
+Package 'typescript-dev' has no installation candidate,dependency_error,False,medium
+Could not resolve dependency: peer flask@18.2.0 from package,dependency_error,False,high
+tsconfig.json: Property 'port' is required,config_error,False,medium
+SyntaxError: Unexpected token 'let' at line 885,syntax_error,True,medium
+ESLint: Parsing error unexpected token },syntax_error,True,high
+AttributeError: 'NoneType' object has no attribute 'type',runtime_error,True,high
+SyntaxError: invalid syntax at line 515,syntax_error,True,medium
+Could not resolve dependency: peer flask@0.9.1 from package,dependency_error,False,high
+IndexError: list index out of range,runtime_error,True,high
+7 failing test in helper.test.js,test_failure,True,medium
+ECONNREFUSED: Connection refused at localhost:3306,network_error,False,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+TypeError: Cannot read property 'value' of undefined,runtime_error,True,high
+ERESOLVE unable to resolve dependency tree for mocha,dependency_error,False,medium
+composer install failed: express requirements could not be resolved,dependency_error,False,medium
+Error: connect ECONNRESET 8.8.8.8:3306,network_error,False,high
+FAILED test_password_validation - AssertionError,test_failure,True,high
+ETIMEDOUT: connection timed out to 127.0.0.1:9092,network_error,False,medium
+ModuleNotFoundError: No module named 'flask',dependency_error,False,high
+Could not resolve dependency: peer requests@1.0.0 from package,dependency_error,False,high
+ParseError: Missing closing bracket '=' at line 339,syntax_error,True,high
+Request failed with status code 401,network_error,False,high
+ESLint: Parsing error unexpected token =,syntax_error,True,high
+ImportError: cannot import name 'Controller' from 'react',dependency_error,False,high
+FetchError: request to https://api.example.com/api failed,network_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+Test failed: expected {} but received undefined,test_failure,True,medium
+gyp ERR! build error during npm install eslint,dependency_error,False,high
+npm ERR! code ETARGET - version 0.9.1 not found in registry,dependency_error,False,medium
+ImportError: cannot import name 'Component' from 'webpack',dependency_error,False,high
+SyntaxError: invalid syntax at line 368,syntax_error,True,medium
+ETIMEDOUT: connection timed out to 127.0.0.1:27017,network_error,False,medium
+error TS1005: 'let' expected,syntax_error,True,medium
+Error: Required config key 'AWS_ACCESS_KEY_ID' not found,config_error,False,medium
+Error: Cannot find module '@babel/flask',dependency_error,False,medium
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,medium
+"Ran 3 tests, 1 failed, 2 passed",test_failure,True,medium
+ParseError: Missing closing bracket ':' at line 800,syntax_error,True,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,high
+Cannot find module 'flask' from 'app.js',dependency_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 86,config_error,False,high
+FetchError: request to https://cache.local/api failed,network_error,False,high
+error: expected '=' before ':' token at line 363,syntax_error,True,high
+npm ERR! 404 Not Found - mocha@1.0.0,dependency_error,False,medium
+✗ should return valid token - Expected object to have property,test_failure,True,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+AttributeError: 'NoneType' object has no attribute 'length',runtime_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+composer install failed: mocha requirements could not be resolved,dependency_error,False,medium
+"Ran 18 tests, 1 failed, 17 passed",test_failure,True,medium
+ECONNABORTED: timeout of 5000ms exceeded,network_error,False,high
+npm WARN deprecated typescript@2.1.3 has known vulnerabilities,dependency_error,False,high
+SyntaxError: invalid syntax at line 628,syntax_error,True,high
+ERESOLVE unable to resolve dependency tree for pandas,dependency_error,False,high
+AttributeError: 'NoneType' object has no attribute 'data',runtime_error,True,high
+"Ran 16 tests, 1 failed, 15 passed",test_failure,True,medium
+Error: Timeout - Async callback not invoked within 3268ms,test_failure,True,high
+TypeError: Cannot read property 'id' of undefined,runtime_error,True,medium
+ConfigError: Missing 'ServerName' section in config.yml,config_error,False,high
+Error: Timeout - Async callback not invoked within 4826ms,test_failure,True,medium
+ETIMEDOUT: connection timed out to 127.0.0.1:9092,network_error,False,high
+ModuleNotFoundError: No module named 'eslint',dependency_error,False,medium
+Unexpected end of JSON input at column 86,syntax_error,True,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+SyntaxError: invalid syntax at line 601,syntax_error,True,high
+Config validation failed: 'apiKey' must be a boolean,config_error,False,high
+9 failing test in utils.test.js,test_failure,True,medium
+IndentationError: expected an indented block at line 75,syntax_error,True,high
+Uncaught TypeError: config.split is not a function,runtime_error,True,high
+Error: Cannot find module '@babel/numpy',dependency_error,False,high
+Error: Cannot find module '@babel/express',dependency_error,False,medium
+composer install failed: django requirements could not be resolved,dependency_error,False,medium
+KeyError: 'message' not found,runtime_error,True,high
+fetch failed: NetworkError when attempting to fetch resource from npm.pkg.github.com,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching numpy,dependency_error,False,medium
+19 failing test in user.test.js,test_failure,True,high
+npm ERR! 404 Not Found - babel@4.5.1,dependency_error,False,high
+Error: Required config key 'API_KEY' not found,config_error,False,high
+ModuleNotFoundError: No module named 'lodash',dependency_error,False,high
+SyntaxError: Unexpected token 'return' at line 968,syntax_error,True,high
+yarn add failed: ESOCKETTIMEDOUT while fetching requests,dependency_error,False,high
+FAIL src/components/Header.test.js,test_failure,True,medium
+✕ renders correctly (3484 ms),test_failure,True,high
+1 failing test in api.test.js,test_failure,True,high
+Unexpected end of JSON input at column 33,syntax_error,True,high
+Invalid credentials in nginx.conf,config_error,False,high
+ImportError: cannot import name 'Router' from 'numpy',dependency_error,False,high
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,high
+ValueError: invalid literal for int() with base 10: 'NaN',runtime_error,True,high
+ESLint: Parsing error unexpected token const,syntax_error,True,medium
+Error parsing docker-compose.yml: invalid syntax at line 197,config_error,False,medium
+SyntaxError: missing let after argument list,syntax_error,True,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+Error parsing docker-compose.yml: invalid syntax at line 56,config_error,False,medium
+TypeError: Cannot read property 'status' of undefined,runtime_error,True,medium
+TypeError: 'list' object is not callable,runtime_error,True,high
+Error: Missing required environment variable AWS_ACCESS_KEY_ID,config_error,False,medium
+AssertionError: Expected false but got 4,test_failure,True,medium
+webpack.config.js: Invalid configuration object,config_error,False,medium
+Error: SECRET_KEY is not defined in .env file,config_error,False,high
+FAILED test_data_parsing - AssertionError,test_failure,True,medium
+ValueError: invalid literal for int() with base 10: 'undefined',runtime_error,True,medium
+error TS1005: ':' expected,syntax_error,True,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+503 Service Temporarily Unavailable (haproxy),network_error,False,medium
+Test failed: expected 404 but received 403,test_failure,True,medium
+Error: Required config key 'MONGODB_URI' not found,config_error,False,medium
+ReferenceError: y is not defined,runtime_error,True,high
+"Ran 6 tests, 1 failed, 5 passed",test_failure,True,high
+pip install failed: No matching distribution found for numpy==1.0.0,dependency_error,False,medium
+KeyError: 'value' not found,runtime_error,True,medium
+ConfigurationError: Invalid config file format in config.json,config_error,False,medium
+unable to access 'https://db.internal': Connection timed out,network_error,False,medium
+nginx: configuration file test failed in tsconfig.json,config_error,False,high
+Error: connect ECONNRESET 172.16.0.2:443,network_error,False,medium
+Test failed: expected undefined but received 500,test_failure,True,high
+Uncaught TypeError: x.join is not a function,runtime_error,True,high
+error: expected ')' before '{' token at line 746,syntax_error,True,high
+"ENOENT: no such file or directory, open 'docker-compose.yml'",config_error,False,medium
+504 Gateway Time-out nginx,network_error,False,high
+Request failed with status code 504,network_error,False,high
+SyntaxError: invalid syntax at line 546,syntax_error,True,medium
+SyntaxError: invalid syntax at line 160,syntax_error,True,high
+Cannot find module 'django' from 'index.js',dependency_error,False,high
+Uncaught TypeError: req.forEach is not a function,runtime_error,True,high
+error TS1005: ')' expected,syntax_error,True,high
+503 Service Temporarily Unavailable (aws-elb),network_error,False,medium
+ParseError: Missing closing bracket 'class' at line 926,syntax_error,True,medium
+error TS1668: Cannot find name 'data',syntax_error,True,medium
+error: expected '(' before '(' token at line 631,syntax_error,True,high
+gyp ERR! build error during npm install flask,dependency_error,False,high
+error TS1005: 'return' expected,syntax_error,True,medium
+FAILED test_calculate_sum - AssertionError,test_failure,True,medium
+curl: (7) Failed to connect to api.example.com port 27017,network_error,False,medium
+curl: (7) Failed to connect to github.com port 22,network_error,False,high
+error: expected '{' before ';' token at line 587,syntax_error,True,high
+npm ERR! code ETARGET - version 1.0.0 not found in registry,dependency_error,False,high
+503 Service Temporarily Unavailable (cloudflare),network_error,False,high
+npm ERR! code ETARGET - version 2.1.3 not found in registry,dependency_error,False,high
+✕ renders correctly (4518 ms),test_failure,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+Package 'babel-dev' has no installation candidate,dependency_error,False,high
+✕ renders correctly (461 ms),test_failure,True,high
+Invalid credentials in tsconfig.json,config_error,False,high
+Error: Invalid configuration - 'ServerName' is required,config_error,False,medium
+FAIL: test_calculate_sum - assertion failed,test_failure,True,high
+DNS lookup failed: SERVFAIL for npm.pkg.github.com,network_error,False,medium
+ERESOLVE unable to resolve dependency tree for django,dependency_error,False,high
+nginx: configuration file test failed in .env,config_error,False,medium
+TypeError: y.forEach is not a function,runtime_error,True,medium
+pip install failed: No matching distribution found for react==1.0.0,dependency_error,False,high
+Error: connect ECONNRESET 192.168.1.1:9092,network_error,False,medium
+DNS lookup failed: SERVFAIL for localhost,network_error,False,medium
+ModuleNotFoundError: No module named 'lodash',dependency_error,False,medium
+SyntaxError: Unexpected token ':' at line 168,syntax_error,True,medium
+composer install failed: requests requirements could not be resolved,dependency_error,False,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+"Expected: null, Received: false",test_failure,True,medium
+go get: module numpy not found,dependency_error,False,high
+ECONNREFUSED: Connection refused at npm.pkg.github.com:3306,network_error,False,medium
+npm WARN deprecated flask@16.8.0 has known vulnerabilities,dependency_error,False,high
+AssertionError: Expected [] but got null,test_failure,True,high
+ReferenceError: res is not defined,runtime_error,True,medium
+502 Bad Gateway - upstream prematurely closed connection to cache.local,network_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+SyntaxError: missing : after argument list,syntax_error,True,high
+✗ should return error message - Expected object to have property,test_failure,True,high
+jest test suite failed with 17 errors,test_failure,True,high
+Error: Timeout - Async callback not invoked within 3999ms,test_failure,True,medium
+DNS lookup failed: SERVFAIL for registry.npmjs.org,network_error,False,medium
+ParseError: Missing closing bracket '(' at line 900,syntax_error,True,medium
+ReferenceError: item is not defined,runtime_error,True,high
+FetchError: request to https://registry.npmjs.org/api failed,network_error,False,medium
+SyntaxError: invalid syntax at line 236,syntax_error,True,medium
+Error: Required config key 'DATABASE_URL' not found,config_error,False,high
+TypeError: 'int' object is not callable,runtime_error,True,high
+IndentationError: expected an indented block at line 5,syntax_error,True,high
+Config validation failed: 'compilerOptions' must be a array,config_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching django,dependency_error,False,high
+fetch failed: NetworkError when attempting to fetch resource from cache.local,network_error,False,medium
+Kubernetes: ConfigMap host not found,config_error,False,medium
+✕ renders correctly (936 ms),test_failure,True,medium
+IndentationError: expected an indented block at line 924,syntax_error,True,medium
+ConfigError: Missing 'ServerName' section in config.yml,config_error,False,high
+tsconfig.json: Property 'host' is required,config_error,False,high
+FetchError: request to https://localhost/api failed,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching mocha,dependency_error,False,high
+"Ran 3 tests, 1 failed, 2 passed",test_failure,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+Uncaught TypeError: user.push is not a function,runtime_error,True,medium
+Invalid credentials in .env,config_error,False,medium
+go get: module chai not found,dependency_error,False,medium
+Error: Missing required environment variable API_KEY,config_error,False,medium
+Error reading config: YAML parse error at line 173,config_error,False,medium
+EADDRINUSE: address already in use :::22,network_error,False,high
+Could not resolve dependency: peer mocha@next from package,dependency_error,False,medium
+npm ERR! code ETARGET - version latest not found in registry,dependency_error,False,high
+go get: module react not found,dependency_error,False,medium
+12 failing test in config.test.js,test_failure,True,medium
+ERESOLVE unable to resolve dependency tree for babel,dependency_error,False,medium
+TypeError: user.includes is not a function,runtime_error,True,high
+Error: Timeout - Async callback not invoked within 703ms,test_failure,True,high
+Uncaught TypeError: config.filter is not a function,runtime_error,True,medium
+ParseError: Missing closing bracket 'let' at line 136,syntax_error,True,high
+HTTP Error 403: Gateway Timeout,network_error,False,medium
+Error: Missing required environment variable NODE_ENV,config_error,False,medium
+IndexError: list index out of range,runtime_error,True,medium
+Apache: Invalid configuration directive 'host',config_error,False,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+pip install failed: No matching distribution found for flask==4.5.1,dependency_error,False,high
+SSH: Connection refused on port 27017,network_error,False,high
+FetchError: request to https://api.example.com/api failed,network_error,False,high
+TypeError: 'set' object is not callable,runtime_error,True,medium
+TypeError: Cannot read properties of null (reading 'type'),runtime_error,True,high
+18 failing test in auth.test.js,test_failure,True,medium
+Error parsing docker-compose.yml: invalid syntax at line 47,config_error,False,medium
+"ENOENT: no such file or directory, open 'nginx.conf'",config_error,False,high
+Error: getaddrinfo ENOTFOUND registry.npmjs.org,network_error,False,high
+HTTP Error 429: Internal Server Error,network_error,False,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+Request failed with status code 404,network_error,False,high
+KeyError: 'data' not found,runtime_error,True,medium
+FAIL src/components/Sidebar.test.js,test_failure,True,high
+Error: STRIPE_SECRET_KEY is not defined in .env file,config_error,False,high
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,medium
+ValueError: invalid literal for int() with base 10: 'true',runtime_error,True,high
+npm WARN deprecated numpy@1.0.0 has known vulnerabilities,dependency_error,False,medium
+✗ should return empty array - Expected object to have property,test_failure,True,medium
+TypeError: Cannot read property 'length' of undefined,runtime_error,True,high
+Invalid credentials in .env,config_error,False,medium
+ERESOLVE unable to resolve dependency tree for pandas,dependency_error,False,high
+NameError: name 'config' is not defined,runtime_error,True,high
+ModuleNotFoundError: No module named 'requests',dependency_error,False,high
+SyntaxError: Unexpected token ';' at line 679,syntax_error,True,high
+ECONNREFUSED: Connection refused at db.internal:5432,network_error,False,medium
+HTTP Error 503: Not Found,network_error,False,medium
+EADDRINUSE: address already in use :::27017,network_error,False,high
+Invalid credentials in config.json,config_error,False,high
+Could not resolve dependency: peer babel@1.0.0 from package,dependency_error,False,medium
+npm ERR! code ETARGET - version 4.5.1 not found in registry,dependency_error,False,medium
+Error: getaddrinfo ENOTFOUND 127.0.0.1,network_error,False,high
+TypeError: item.map is not a function,runtime_error,True,high
+KeyError: 'value' not found,runtime_error,True,high
+503 Service Temporarily Unavailable (apache),network_error,False,medium
+KeyError: 'type' not found,runtime_error,True,high
+Error: Cannot find module '@babel/flask',dependency_error,False,high
+Uncaught TypeError: x.map is not a function,runtime_error,True,high
+"ENOENT: no such file or directory, open '.env'",config_error,False,medium
+go get: module express not found,dependency_error,False,medium
+14 failing test in database.test.js,test_failure,True,medium
+error: expected '}' before '[' token at line 225,syntax_error,True,high
+TypeError: Cannot read properties of null (reading 'type'),runtime_error,True,high
+503 Service Temporarily Unavailable (nginx),network_error,False,high
+error TS1005: '(' expected,syntax_error,True,high
+TypeError: Cannot read properties of null (reading 'children'),runtime_error,True,medium
+ECONNABORTED: timeout of 30000ms exceeded,network_error,False,medium
+Test failed: expected 10 but received 4,test_failure,True,high
+"AssertionError: Expected ""hello"" but got undefined",test_failure,True,high
+Error: connect ECONNRESET 127.0.0.1:8080,network_error,False,medium
+AttributeError: 'NoneType' object has no attribute 'id',runtime_error,True,medium
+Cannot find module 'express' from 'server.js',dependency_error,False,high
+SyntaxError: invalid syntax at line 393,syntax_error,True,medium
+ParseError: Missing closing bracket ';' at line 131,syntax_error,True,medium
+jest test suite failed with 3 errors,test_failure,True,medium
+Could not resolve dependency: peer babel@2.1.3 from package,dependency_error,False,high
+ETIMEDOUT: connection timed out to npm.pkg.github.com:22,network_error,False,medium
+EHOSTUNREACH: No route to host api.example.com,network_error,False,high
+✕ renders correctly (1930 ms),test_failure,True,medium
+ECONNREFUSED: Connection refused at api.example.com:27017,network_error,False,high
+error TS7090: Cannot find name 'item',syntax_error,True,medium
+pip install failed: No matching distribution found for numpy==16.8.0,dependency_error,False,high
+HTTP Error 500: Too Many Requests,network_error,False,medium
+composer install failed: express requirements could not be resolved,dependency_error,False,high
+SyntaxError: Unterminated string constant at line 395,syntax_error,True,medium
+IndentationError: expected an indented block at line 377,syntax_error,True,high
+go get: module webpack not found,dependency_error,False,high
+ImportError: cannot import name 'Component' from 'mocha',dependency_error,False,high
+Error reading config: YAML parse error at line 9,config_error,False,medium
+HTTP Error 404: Bad Gateway,network_error,False,high
+Uncaught TypeError: item.push is not a function,runtime_error,True,medium
+Apache: Invalid configuration directive 'port',config_error,False,medium
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+ValueError: invalid literal for int() with base 10: 'undefined',runtime_error,True,medium
+Config validation failed: 'apiKey' must be a object,config_error,False,high
+ConfigurationError: Invalid config file format in docker-compose.yml,config_error,False,medium
+"Ran 18 tests, 1 failed, 17 passed",test_failure,True,high
+DNS lookup failed: SERVFAIL for registry.npmjs.org,network_error,False,high
+FAIL src/components/Sidebar.test.js,test_failure,True,high
+Test failed: expected true but received true,test_failure,True,high
+nginx: configuration file test failed in package.json,config_error,False,high
+error TS4740: Cannot find name 'req',syntax_error,True,medium
+"Expected: null, Received: 0",test_failure,True,medium
+TypeError: 'str' object is not callable,runtime_error,True,high
+Apache: Invalid configuration directive 'version',config_error,False,high
+ETIMEDOUT: connection timed out to npm.pkg.github.com:6379,network_error,False,medium
+ModuleNotFoundError: No module named 'lodash',dependency_error,False,medium
+"ENOENT: no such file or directory, open 'tsconfig.json'",config_error,False,medium
+AttributeError: 'NoneType' object has no attribute 'data',runtime_error,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+gyp ERR! build error during npm install numpy,dependency_error,False,high
+TypeError: config.includes is not a function,runtime_error,True,medium
+AssertionError: Expected true but got [1],test_failure,True,high
+error: expected ']' before 'var' token at line 403,syntax_error,True,high
+Could not resolve dependency: peer flask@2.1.3 from package,dependency_error,False,high
+Uncaught TypeError: item.find is not a function,runtime_error,True,medium
+502 Bad Gateway - upstream prematurely closed connection to npm.pkg.github.com,network_error,False,medium
+ConfigurationError: Invalid config file format in nginx.conf,config_error,False,high
+ETIMEDOUT: connection timed out to db.internal:9092,network_error,False,high
+ConfigError: Missing 'compilerOptions' section in config.yml,config_error,False,high
+TypeError: 'set' object is not callable,runtime_error,True,high
+TypeError: 'dict' object is not callable,runtime_error,True,high
+jest test suite failed with 18 errors,test_failure,True,high
+ESLint: Parsing error unexpected token :,syntax_error,True,medium
+Test failed: expected 200 but received null,test_failure,True,high
+gyp ERR! build error during npm install requests,dependency_error,False,high
+jest test suite failed with 14 errors,test_failure,True,high
+AssertionError: Expected null but got 403,test_failure,True,medium
+Error: Missing required environment variable PORT,config_error,False,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+SyntaxError: missing class after argument list,syntax_error,True,high
+Test failed: expected {} but received undefined,test_failure,True,medium
+webpack.config.js: Invalid configuration object,config_error,False,high
+FAIL src/components/Footer.test.js,test_failure,True,medium
+go get: module babel not found,dependency_error,False,medium
+TypeError: user.push is not a function,runtime_error,True,medium
+Uncaught TypeError: module.reduce is not a function,runtime_error,True,high
+Error: Cannot find module '@babel/pandas',dependency_error,False,medium
+nginx: configuration file test failed in docker-compose.yml,config_error,False,medium
+gyp ERR! build error during npm install typescript,dependency_error,False,high
+DNS lookup failed: SERVFAIL for 127.0.0.1,network_error,False,high
+Kubernetes: ConfigMap ServerName not found,config_error,False,medium
+error TS3430: Cannot find name 'result',syntax_error,True,high
+composer install failed: typescript requirements could not be resolved,dependency_error,False,high
+ImportError: cannot import name 'Component' from 'mocha',dependency_error,False,high
+TypeError: 'tuple' object is not callable,runtime_error,True,high
+EHOSTUNREACH: No route to host localhost,network_error,False,medium
+DNS lookup failed: SERVFAIL for localhost,network_error,False,high
+ERESOLVE unable to resolve dependency tree for typescript,dependency_error,False,medium
+"Ran 8 tests, 1 failed, 7 passed",test_failure,True,medium
+go get: module eslint not found,dependency_error,False,high
+fetch failed: NetworkError when attempting to fetch resource from 127.0.0.1,network_error,False,medium
+curl: (7) Failed to connect to api.example.com port 5432,network_error,False,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+Could not resolve dependency: peer numpy@latest from package,dependency_error,False,medium
+"AssertionError: Expected ""hello"" but got undefined",test_failure,True,medium
+Config validation failed: 'version' must be a string,config_error,False,medium
+tsconfig.json: Property 'compilerOptions' is required,config_error,False,medium
+SyntaxError: missing ) after argument list,syntax_error,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+FAILED test_user_login - AssertionError,test_failure,True,high
+SyntaxError: missing ( after argument list,syntax_error,True,high
+TypeError: Cannot read property 'id' of undefined,runtime_error,True,high
+✗ should return error message - Expected object to have property,test_failure,True,high
+ConfigError: Missing 'apiKey' section in config.yml,config_error,False,high
+ImportError: cannot import name 'Component' from 'flask',dependency_error,False,high
+unable to access 'https://cache.local': Connection timed out,network_error,False,high
+ERESOLVE unable to resolve dependency tree for babel,dependency_error,False,high
+Uncaught TypeError: item.filter is not a function,runtime_error,True,high
+503 Service Temporarily Unavailable (apache),network_error,False,high
+TypeError: Cannot read property 'message' of undefined,runtime_error,True,high
+FetchError: request to https://cache.local/api failed,network_error,False,high
+SyntaxError: invalid syntax at line 197,syntax_error,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+ModuleNotFoundError: No module named 'chai',dependency_error,False,high
+Unexpected end of JSON input at column 86,syntax_error,True,high
+FAIL src/components/Modal.test.js,test_failure,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+ImportError: cannot import name 'Model' from 'express',dependency_error,False,medium
+Request failed with status code 502,network_error,False,medium
+tsconfig.json: Property 'apiKey' is required,config_error,False,high
+504 Gateway Time-out aws-elb,network_error,False,medium
+ImportError: cannot import name 'View' from 'requests',dependency_error,False,medium
+503 Service Temporarily Unavailable (aws-elb),network_error,False,medium
+SSH: Connection refused on port 80,network_error,False,high
+ConfigurationError: Invalid config file format in docker-compose.yml,config_error,False,medium
+Cannot find module 'flask' from 'config.js',dependency_error,False,medium
+"Expected: 10, Received: 500",test_failure,True,high
+ESLint: Parsing error unexpected token =,syntax_error,True,medium
+Package 'django-dev' has no installation candidate,dependency_error,False,medium
+npm ERR! code ETARGET - version latest not found in registry,dependency_error,False,high
+FAIL: test_password_validation - assertion failed,test_failure,True,medium
+TypeError: req.push is not a function,runtime_error,True,high
+SyntaxError: invalid syntax at line 224,syntax_error,True,high
+DNS lookup failed: SERVFAIL for db.internal,network_error,False,high
+ECONNREFUSED: Connection refused at registry.npmjs.org:22,network_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 156,config_error,False,high
+Error: connect ECONNRESET 192.168.1.1:5432,network_error,False,medium
+error: expected '[' before 'const' token at line 498,syntax_error,True,medium
+Error: connect ECONNRESET 127.0.0.1:5432,network_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+Package 'jest-dev' has no installation candidate,dependency_error,False,high
+KeyError: 'length' not found,runtime_error,True,high
+FAIL src/components/Footer.test.js,test_failure,True,high
+KeyError: 'children' not found,runtime_error,True,high
+"ENOENT: no such file or directory, open 'tsconfig.json'",config_error,False,medium
+SyntaxError: missing { after argument list,syntax_error,True,high
+Missing DATABASE_URL in environment variables,config_error,False,high
+fetch failed: NetworkError when attempting to fetch resource from 127.0.0.1,network_error,False,medium
+pip install failed: No matching distribution found for lodash==1.0.0,dependency_error,False,high
+"Expected: 404, Received: 4",test_failure,True,high
+AssertionError: Expected {} but got 500,test_failure,True,medium
+Could not resolve dependency: peer webpack@2.1.3 from package,dependency_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+jest test suite failed with 17 errors,test_failure,True,high
+Error: getaddrinfo ENOTFOUND github.com,network_error,False,medium
+nginx: configuration file test failed in docker-compose.yml,config_error,False,high
+KeyError: 'children' not found,runtime_error,True,high
+Missing DATABASE_URL in environment variables,config_error,False,high
+npm ERR! 404 Not Found - mocha@1.0.0,dependency_error,False,medium
+✕ renders correctly (1362 ms),test_failure,True,medium
+FAIL src/components/Card.test.js,test_failure,True,high
+ECONNREFUSED: Connection refused at cache.local:6379,network_error,False,medium
+TypeError: Cannot read properties of null (reading 'message'),runtime_error,True,high
+Cannot find module 'numpy' from 'config.js',dependency_error,False,medium
+Uncaught TypeError: y.join is not a function,runtime_error,True,medium
+Package 'express-dev' has no installation candidate,dependency_error,False,high
+gyp ERR! build error during npm install django,dependency_error,False,high
+yarn add failed: ESOCKETTIMEDOUT while fetching typescript,dependency_error,False,medium
+Error: Missing required environment variable STRIPE_SECRET_KEY,config_error,False,medium
+Snapshot does not match stored snapshot for Button,test_failure,True,high
+AssertionError: Expected 5 but got false,test_failure,True,medium
+error: expected 'const' before 'return' token at line 906,syntax_error,True,high
+"Test failed: expected 200 but received ""world""",test_failure,True,high
+503 Service Temporarily Unavailable (aws-elb),network_error,False,medium
+Could not resolve dependency: peer chai@0.9.1 from package,dependency_error,False,medium
+Error: Invalid configuration - 'compilerOptions' is required,config_error,False,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+Snapshot does not match stored snapshot for Card,test_failure,True,medium
+SSH: Connection refused on port 8080,network_error,False,medium
+error TS9399: Cannot find name 'user',syntax_error,True,medium
+12 failing test in config.test.js,test_failure,True,medium
+Error: Invalid configuration - 'host' is required,config_error,False,high
+ESLint: Parsing error unexpected token let,syntax_error,True,high
+ImportError: cannot import name 'View' from 'typescript',dependency_error,False,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+Error parsing docker-compose.yml: invalid syntax at line 188,config_error,False,medium
+fetch failed: NetworkError when attempting to fetch resource from api.example.com,network_error,False,medium
+pip install failed: No matching distribution found for pandas==18.2.0,dependency_error,False,high
+Missing SMTP_HOST in environment variables,config_error,False,high
+yarn add failed: ESOCKETTIMEDOUT while fetching express,dependency_error,False,medium
+TypeError: Cannot read property 'value' of undefined,runtime_error,True,high
+✕ renders correctly (2076 ms),test_failure,True,high
+EADDRINUSE: address already in use :::80,network_error,False,high
+npm ERR! code ETARGET - version 18.2.0 not found in registry,dependency_error,False,high
+Error: Missing required environment variable SECRET_KEY,config_error,False,high
+SyntaxError: Unexpected token 'let' at line 646,syntax_error,True,high
+FAIL: test_calculate_sum - assertion failed,test_failure,True,medium
+TypeError: x.find is not a function,runtime_error,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+504 Gateway Time-out aws-elb,network_error,False,medium
+Uncaught TypeError: data.find is not a function,runtime_error,True,high
+ModuleNotFoundError: No module named 'chai',dependency_error,False,high
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,high
+Error: MONGODB_URI is not defined in .env file,config_error,False,high
+error TS1005: ':' expected,syntax_error,True,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+TypeError: 'int' object is not callable,runtime_error,True,high
+Error: getaddrinfo ENOTFOUND localhost,network_error,False,high
+SyntaxError: Unexpected token 'function' at line 250,syntax_error,True,high
+TypeError: Cannot read property 'value' of undefined,runtime_error,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+TypeError: 'set' object is not callable,runtime_error,True,high
+"Expected: [], Received: {""a"":1}",test_failure,True,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+SyntaxError: missing = after argument list,syntax_error,True,high
+nginx: configuration file test failed in .env,config_error,False,high
+FAIL src/components/Sidebar.test.js,test_failure,True,medium
+Error: getaddrinfo ENOTFOUND npm.pkg.github.com,network_error,False,high
+Test failed: expected 200 but received null,test_failure,True,medium
+Error: Missing required environment variable DATABASE_URL,config_error,False,medium
+ECONNREFUSED: Connection refused at 127.0.0.1:8080,network_error,False,high
+HTTP Error 429: Unauthorized,network_error,False,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching express,dependency_error,False,medium
+Error: connect ECONNRESET 10.0.0.5:5432,network_error,False,medium
+Error: Invalid configuration - 'database' is required,config_error,False,high
+Request failed with status code 404,network_error,False,medium
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,high
+Package 'jest-dev' has no installation candidate,dependency_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,medium
+SyntaxError: Unterminated string constant at line 645,syntax_error,True,high
+"Expected: null, Received: true",test_failure,True,high
+Could not resolve dependency: peer lodash@2.1.3 from package,dependency_error,False,high
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,high
+HTTP Error 503: Bad Gateway,network_error,False,medium
+IndexError: list index out of range,runtime_error,True,high
+composer install failed: express requirements could not be resolved,dependency_error,False,high
+ECONNREFUSED: Connection refused at npm.pkg.github.com:3000,network_error,False,high
+Test failed: expected undefined but received true,test_failure,True,high
+error TS3026: Cannot find name 'item',syntax_error,True,high
+ESLint: Parsing error unexpected token ],syntax_error,True,high
+composer install failed: express requirements could not be resolved,dependency_error,False,high
+SSH: Connection refused on port 6379,network_error,False,high
+FAIL src/components/Header.test.js,test_failure,True,high
+AssertionError: Expected 5 but got 0,test_failure,True,high
+DNS lookup failed: SERVFAIL for npm.pkg.github.com,network_error,False,medium
+"Ran 15 tests, 1 failed, 14 passed",test_failure,True,high
+ParseError: Missing closing bracket '=' at line 970,syntax_error,True,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,high
+Error: connect ECONNRESET 127.0.0.1:27017,network_error,False,medium
+TypeError: req.find is not a function,runtime_error,True,medium
+"error: expected ',' before ';' token at line 645",syntax_error,True,high
+FAIL: test_api_response - assertion failed,test_failure,True,high
+ECONNREFUSED: Connection refused at api.example.com:8080,network_error,False,high
+IndexError: list index out of range,runtime_error,True,high
+ESLint: Parsing error unexpected token ;,syntax_error,True,high
+TypeError: Cannot read properties of null (reading 'type'),runtime_error,True,high
+tsconfig.json: Property 'port' is required,config_error,False,high
+Config validation failed: 'password' must be a boolean,config_error,False,high
+✗ should return status 200 - Expected object to have property,test_failure,True,medium
+Error: Missing required environment variable DATABASE_URL,config_error,False,high
+Error: Invalid configuration - 'version' is required,config_error,False,medium
+Unexpected end of JSON input at column 99,syntax_error,True,high
+SyntaxError: missing class after argument list,syntax_error,True,high
+DNS lookup failed: SERVFAIL for github.com,network_error,False,medium
+KeyError: 'status' not found,runtime_error,True,high
+Error: Timeout - Async callback not invoked within 59ms,test_failure,True,high
+17 failing test in config.test.js,test_failure,True,medium
+ECONNABORTED: timeout of 60000ms exceeded,network_error,False,high
+FAILED test_api_response - AssertionError,test_failure,True,high
+ECONNABORTED: timeout of 30000ms exceeded,network_error,False,high
+ETIMEDOUT: connection timed out to github.com:6379,network_error,False,medium
+SyntaxError: Unexpected token 'var' at line 94,syntax_error,True,medium
+TypeError: Cannot read property 'type' of undefined,runtime_error,True,medium
+unable to access 'https://cache.local': Connection timed out,network_error,False,medium
+ESLint: Parsing error unexpected token (,syntax_error,True,medium
+ModuleNotFoundError: No module named 'express',dependency_error,False,medium
+AssertionError: Expected true but got 500,test_failure,True,medium
+Config validation failed: 'database' must be a number,config_error,False,high
+EHOSTUNREACH: No route to host cache.local,network_error,False,high
+TypeError: data.find is not a function,runtime_error,True,high
+npm ERR! code ETARGET - version 4.5.1 not found in registry,dependency_error,False,high
+Test failed: expected true but received 4,test_failure,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+ParseError: Missing closing bracket '[' at line 469,syntax_error,True,medium
+Invalid credentials in tsconfig.json,config_error,False,high
+npm ERR! 404 Not Found - jest@latest,dependency_error,False,medium
+tsconfig.json: Property 'compilerOptions' is required,config_error,False,high
+ConfigurationError: Invalid config file format in tsconfig.json,config_error,False,high
+✕ renders correctly (492 ms),test_failure,True,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+curl: (7) Failed to connect to api.example.com port 443,network_error,False,medium
+SyntaxError: missing ; after argument list,syntax_error,True,high
+webpack.config.js: Invalid configuration object,config_error,False,medium
+Snapshot does not match stored snapshot for Card,test_failure,True,high
+Package 'numpy-dev' has no installation candidate,dependency_error,False,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+FAIL: test_api_response - assertion failed,test_failure,True,medium
+Uncaught TypeError: item.includes is not a function,runtime_error,True,high
+FAIL src/components/Footer.test.js,test_failure,True,high
+Request failed with status code 404,network_error,False,medium
+ParseError: Missing closing bracket 'const' at line 813,syntax_error,True,high
+Error: getaddrinfo ENOTFOUND github.com,network_error,False,medium
+ESLint: Parsing error unexpected token [,syntax_error,True,medium
+KeyError: 'name' not found,runtime_error,True,medium
+ESLint: Parsing error unexpected token :,syntax_error,True,medium
+"Expected: true, Received: 403",test_failure,True,high
+Invalid credentials in config.json,config_error,False,high
+TypeError: 'int' object is not callable,runtime_error,True,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+Snapshot does not match stored snapshot for Sidebar,test_failure,True,high
+HTTP Error 403: Service Unavailable,network_error,False,medium
+SyntaxError: Unexpected token 'return' at line 864,syntax_error,True,medium
+SyntaxError: Unexpected token 'var' at line 329,syntax_error,True,medium
+"Expected: 404, Received: false",test_failure,True,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+✗ should return empty array - Expected object to have property,test_failure,True,medium
+503 Service Temporarily Unavailable (haproxy),network_error,False,high
+Error: Missing required environment variable DATABASE_URL,config_error,False,high
+"Expected: ""hello"", Received: null",test_failure,True,medium
+ESLint: Parsing error unexpected token ;,syntax_error,True,medium
+Test failed: expected false but received 500,test_failure,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+TypeError: config.find is not a function,runtime_error,True,high
+Error: getaddrinfo ENOTFOUND api.example.com,network_error,False,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,high
+TypeError: Cannot read property 'data' of undefined,runtime_error,True,medium
+FAILED test_password_validation - AssertionError,test_failure,True,high
+IndentationError: expected an indented block at line 818,syntax_error,True,high
+npm ERR! 404 Not Found - jest@1.0.0,dependency_error,False,medium
+tsconfig.json: Property 'ServerName' is required,config_error,False,medium
+Test failed: expected 10 but received null,test_failure,True,medium
+SyntaxError: missing ; after argument list,syntax_error,True,high
+Error: Required config key 'STRIPE_SECRET_KEY' not found,config_error,False,high
+SyntaxError: invalid syntax at line 687,syntax_error,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+Error: Cannot find module '@babel/react',dependency_error,False,high
+ReferenceError: document is not defined,runtime_error,True,medium
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+error: expected 'class' before ':' token at line 515,syntax_error,True,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+ModuleNotFoundError: No module named 'typescript',dependency_error,False,high
+error TS3701: Cannot find name 'result',syntax_error,True,medium
+ImportError: cannot import name 'View' from 'requests',dependency_error,False,high
+Kubernetes: ConfigMap host not found,config_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching flask,dependency_error,False,high
+go get: module requests not found,dependency_error,False,high
+gyp ERR! build error during npm install numpy,dependency_error,False,high
+DNS lookup failed: SERVFAIL for npm.pkg.github.com,network_error,False,medium
+npm ERR! 404 Not Found - mocha@latest,dependency_error,False,high
+Config validation failed: 'port' must be a string,config_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 7,config_error,False,high
+EADDRINUSE: address already in use :::3306,network_error,False,medium
+Apache: Invalid configuration directive 'host',config_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+Kubernetes: ConfigMap ServerName not found,config_error,False,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,high
+npm WARN deprecated lodash@16.8.0 has known vulnerabilities,dependency_error,False,high
+504 Gateway Time-out apache,network_error,False,medium
+SyntaxError: Unexpected token 'return' at line 180,syntax_error,True,high
+"ENOENT: no such file or directory, open 'config.json'",config_error,False,medium
+fetch failed: NetworkError when attempting to fetch resource from registry.npmjs.org,network_error,False,medium
+"Expected: 404, Received: undefined",test_failure,True,high
+Error: Required config key 'AWS_ACCESS_KEY_ID' not found,config_error,False,medium
+SyntaxError: missing class after argument list,syntax_error,True,high
+Uncaught TypeError: y.split is not a function,runtime_error,True,high
+gyp ERR! build error during npm install requests,dependency_error,False,high
+Uncaught TypeError: y.split is not a function,runtime_error,True,medium
+SyntaxError: Unexpected token 'const' at line 511,syntax_error,True,medium
+AttributeError: 'NoneType' object has no attribute 'value',runtime_error,True,high
+SyntaxError: invalid syntax at line 154,syntax_error,True,high
+Snapshot does not match stored snapshot for Footer,test_failure,True,high
+"ENOENT: no such file or directory, open 'config.json'",config_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 125,config_error,False,high
+504 Gateway Time-out apache,network_error,False,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 163,config_error,False,high
+SyntaxError: invalid syntax at line 526,syntax_error,True,high
+ECONNABORTED: timeout of 60000ms exceeded,network_error,False,medium
+SSH: Connection refused on port 5432,network_error,False,high
+TypeError: 'tuple' object is not callable,runtime_error,True,high
+Error: Cannot find module '@babel/typescript',dependency_error,False,high
+pip install failed: No matching distribution found for express==16.8.0,dependency_error,False,high
+"Expected: null, Received: 0",test_failure,True,medium
+ERESOLVE unable to resolve dependency tree for mocha,dependency_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 53,config_error,False,medium
+IndentationError: expected an indented block at line 262,syntax_error,True,high
+npm WARN deprecated typescript@18.2.0 has known vulnerabilities,dependency_error,False,medium
+Snapshot does not match stored snapshot for Header,test_failure,True,medium
+ESLint: Parsing error unexpected token :,syntax_error,True,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching babel,dependency_error,False,high
+ReferenceError: item is not defined,runtime_error,True,high
+Snapshot does not match stored snapshot for Card,test_failure,True,medium
+KeyError: 'type' not found,runtime_error,True,high
+TypeError: window.push is not a function,runtime_error,True,high
+"error TS1005: ',' expected",syntax_error,True,high
+Error parsing docker-compose.yml: invalid syntax at line 100,config_error,False,medium
+pip install failed: No matching distribution found for lodash==1.0.0,dependency_error,False,high
+ParseError: Missing closing bracket '(' at line 811,syntax_error,True,high
+SyntaxError: missing ( after argument list,syntax_error,True,medium
+Invalid credentials in nginx.conf,config_error,False,medium
+Error: Timeout - Async callback not invoked within 2864ms,test_failure,True,high
+Package 'requests-dev' has no installation candidate,dependency_error,False,high
+Package 'react-dev' has no installation candidate,dependency_error,False,high
+Cannot find module 'chai' from 'server.js',dependency_error,False,high
+go get: module mocha not found,dependency_error,False,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+Invalid credentials in tsconfig.json,config_error,False,high
+ESLint: Parsing error unexpected token ;,syntax_error,True,medium
+fetch failed: NetworkError when attempting to fetch resource from localhost,network_error,False,medium
+IndentationError: expected an indented block at line 358,syntax_error,True,high
+TypeError: x.push is not a function,runtime_error,True,high
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,high
+Error: Timeout - Async callback not invoked within 3592ms,test_failure,True,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,medium
+Kubernetes: ConfigMap password not found,config_error,False,medium
+npm ERR! 404 Not Found - react@2.1.3,dependency_error,False,high
+Could not resolve dependency: peer django@2.1.3 from package,dependency_error,False,high
+SyntaxError: Unexpected token '{' at line 825,syntax_error,True,high
+composer install failed: jest requirements could not be resolved,dependency_error,False,high
+unable to access 'https://cache.local': Connection timed out,network_error,False,medium
+ECONNABORTED: timeout of 5000ms exceeded,network_error,False,medium
+ConfigError: Missing 'ServerName' section in config.yml,config_error,False,high
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,medium
+Error: Invalid configuration - 'host' is required,config_error,False,medium
+KeyError: 'children' not found,runtime_error,True,high
+Cannot find module 'webpack' from 'config.js',dependency_error,False,medium
+jest test suite failed with 12 errors,test_failure,True,medium
+Test failed: expected [] but received 403,test_failure,True,medium
+502 Bad Gateway - upstream prematurely closed connection to 127.0.0.1,network_error,False,high
+ERESOLVE unable to resolve dependency tree for chai,dependency_error,False,medium
+AttributeError: 'NoneType' object has no attribute 'name',runtime_error,True,high
+Cannot find module 'requests' from 'config.js',dependency_error,False,high
+Error reading config: YAML parse error at line 80,config_error,False,medium
+npm ERR! 404 Not Found - lodash@next,dependency_error,False,high
+webpack.config.js: Invalid configuration object,config_error,False,high
+Error: Cannot find module '@babel/django',dependency_error,False,high
+"SyntaxError: Unexpected token ',' at line 910",syntax_error,True,medium
+Cannot find module 'django' from 'app.js',dependency_error,False,high
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,medium
+ValueError: invalid literal for int() with base 10: 'null',runtime_error,True,high
+curl: (7) Failed to connect to cache.local port 3000,network_error,False,high
+error TS7650: Cannot find name 'res',syntax_error,True,medium
+npm WARN deprecated react@1.0.0 has known vulnerabilities,dependency_error,False,high
+TypeError: 'dict' object is not callable,runtime_error,True,high
+Error: Timeout - Async callback not invoked within 528ms,test_failure,True,high
+Apache: Invalid configuration directive 'ServerName',config_error,False,medium
+Error: Missing required environment variable NODE_ENV,config_error,False,medium
+Error reading config: YAML parse error at line 70,config_error,False,medium
+pip install failed: No matching distribution found for typescript==next,dependency_error,False,high
+FAIL: test_password_validation - assertion failed,test_failure,True,medium
+"Expected: 404, Received: true",test_failure,True,high
+3 failing test in utils.test.js,test_failure,True,high
+Error: Timeout - Async callback not invoked within 108ms,test_failure,True,high
+ParseError: Missing closing bracket '(' at line 637,syntax_error,True,medium
+SSH: Connection refused on port 443,network_error,False,medium
+✕ renders correctly (2715 ms),test_failure,True,high
+TypeError: 'str' object is not callable,runtime_error,True,high
+ECONNREFUSED: Connection refused at 127.0.0.1:443,network_error,False,medium
+ModuleNotFoundError: No module named 'numpy',dependency_error,False,medium
+Error reading config: YAML parse error at line 63,config_error,False,medium
+Request failed with status code 401,network_error,False,high
+Error: connect ECONNRESET 172.16.0.2:443,network_error,False,medium
+TypeError: Cannot read property 'message' of undefined,runtime_error,True,medium
+composer install failed: requests requirements could not be resolved,dependency_error,False,high
+unable to access 'https://npm.pkg.github.com': Connection timed out,network_error,False,high
+Apache: Invalid configuration directive 'version',config_error,False,high
+tsconfig.json: Property 'password' is required,config_error,False,medium
+Error: Cannot find module '@babel/requests',dependency_error,False,high
+EADDRINUSE: address already in use :::9092,network_error,False,medium
+503 Service Temporarily Unavailable (cloudflare),network_error,False,medium
+"Ran 3 tests, 1 failed, 2 passed",test_failure,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+IndexError: list index out of range,runtime_error,True,high
+Unexpected end of JSON input at column 83,syntax_error,True,medium
+Package 'requests-dev' has no installation candidate,dependency_error,False,medium
+IndexError: list index out of range,runtime_error,True,high
+SyntaxError: missing var after argument list,syntax_error,True,medium
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,high
+Could not resolve dependency: peer babel@1.0.0 from package,dependency_error,False,high
+ECONNABORTED: timeout of 60000ms exceeded,network_error,False,medium
+error TS9096: Cannot find name 'item',syntax_error,True,high
+502 Bad Gateway - upstream prematurely closed connection to localhost,network_error,False,medium
+EHOSTUNREACH: No route to host cache.local,network_error,False,medium
+EADDRINUSE: address already in use :::22,network_error,False,high
+SyntaxError: Unexpected token '}' at line 353,syntax_error,True,high
+Error: connect ECONNRESET 10.0.0.5:3306,network_error,False,high
+502 Bad Gateway - upstream prematurely closed connection to npm.pkg.github.com,network_error,False,high
+FAIL src/components/Sidebar.test.js,test_failure,True,medium
+ImportError: cannot import name 'Router' from 'lodash',dependency_error,False,high
+pip install failed: No matching distribution found for flask==4.5.1,dependency_error,False,high
+Package 'typescript-dev' has no installation candidate,dependency_error,False,high
+jest test suite failed with 15 errors,test_failure,True,high
+ZeroDivisionError: division by zero,runtime_error,True,medium
+"Expected: 10, Received: [1]",test_failure,True,high
+AttributeError: 'NoneType' object has no attribute 'id',runtime_error,True,medium
+✕ renders correctly (3949 ms),test_failure,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+TypeError: Cannot read properties of null (reading 'length'),runtime_error,True,high
+Package 'webpack-dev' has no installation candidate,dependency_error,False,high
+gyp ERR! build error during npm install flask,dependency_error,False,high
+ECONNABORTED: timeout of 30000ms exceeded,network_error,False,medium
+webpack.config.js: Invalid configuration object,config_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,medium
+EHOSTUNREACH: No route to host db.internal,network_error,False,high
+ETIMEDOUT: connection timed out to github.com:8080,network_error,False,medium
+SyntaxError: Unexpected token 'class' at line 654,syntax_error,True,medium
+gyp ERR! build error during npm install chai,dependency_error,False,high
+Error: getaddrinfo ENOTFOUND cache.local,network_error,False,high
+ImportError: cannot import name 'View' from 'express',dependency_error,False,medium
+Invalid credentials in package.json,config_error,False,high
+Error: connect ECONNRESET 8.8.8.8:6379,network_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+AssertionError: Expected null but got [1],test_failure,True,medium
+Cannot find module 'react' from 'server.js',dependency_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching react,dependency_error,False,high
+IndentationError: expected an indented block at line 553,syntax_error,True,high
+8 failing test in database.test.js,test_failure,True,medium
+Invalid credentials in config.json,config_error,False,medium
+Cannot find module 'express' from 'config.js',dependency_error,False,high
+gyp ERR! build error during npm install django,dependency_error,False,medium
+SSH: Connection refused on port 80,network_error,False,medium
+Error: Cannot find module '@babel/chai',dependency_error,False,high
+Test failed: expected [] but received [1],test_failure,True,high
+error TS3540: Cannot find name 'user',syntax_error,True,medium
+KeyError: 'id' not found,runtime_error,True,high
+npm WARN deprecated typescript@2.1.3 has known vulnerabilities,dependency_error,False,high
+Error: API_KEY is not defined in .env file,config_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching react,dependency_error,False,high
+Error: Cannot find module '@babel/django',dependency_error,False,high
+error TS1005: ':' expected,syntax_error,True,medium
+npm WARN deprecated pandas@4.5.1 has known vulnerabilities,dependency_error,False,medium
+curl: (7) Failed to connect to 127.0.0.1 port 3306,network_error,False,high
+TypeError: 'dict' object is not callable,runtime_error,True,medium
+Apache: Invalid configuration directive 'ServerName',config_error,False,medium
+ConfigurationError: Invalid config file format in tsconfig.json,config_error,False,high
+Kubernetes: ConfigMap version not found,config_error,False,medium
+TypeError: Cannot read properties of null (reading 'status'),runtime_error,True,high
+npm ERR! 404 Not Found - express@16.8.0,dependency_error,False,high
+"Test failed: expected 10 but received {""a"":1}",test_failure,True,high
+unable to access 'https://localhost': Connection timed out,network_error,False,medium
+TypeError: res.includes is not a function,runtime_error,True,medium
+Could not resolve dependency: peer babel@4.5.1 from package,dependency_error,False,high
+Unexpected end of JSON input at column 39,syntax_error,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+TypeError: 'str' object is not callable,runtime_error,True,medium
+SyntaxError: Unterminated string constant at line 876,syntax_error,True,medium
+DNS lookup failed: SERVFAIL for 127.0.0.1,network_error,False,high
+ESLint: Parsing error unexpected token ),syntax_error,True,medium
+504 Gateway Time-out nginx,network_error,False,high
+"ENOENT: no such file or directory, open 'package.json'",config_error,False,medium
+Invalid credentials in nginx.conf,config_error,False,high
+tsconfig.json: Property 'apiKey' is required,config_error,False,medium
+Kubernetes: ConfigMap port not found,config_error,False,medium
+Uncaught TypeError: module.includes is not a function,runtime_error,True,medium
+ReferenceError: req is not defined,runtime_error,True,high
+"error: expected ',' before 'let' token at line 912",syntax_error,True,high
+tsconfig.json: Property 'version' is required,config_error,False,medium
+NameError: name 'config' is not defined,runtime_error,True,high
+jest test suite failed with 13 errors,test_failure,True,high
+Error: getaddrinfo ENOTFOUND api.example.com,network_error,False,high
+Uncaught TypeError: item.push is not a function,runtime_error,True,high
+FAILED test_data_parsing - AssertionError,test_failure,True,medium
+504 Gateway Time-out aws-elb,network_error,False,medium
+SyntaxError: invalid syntax at line 793,syntax_error,True,medium
+Error: Missing required environment variable AWS_ACCESS_KEY_ID,config_error,False,medium
+AssertionError: Expected 5 but got undefined,test_failure,True,medium
+IndentationError: expected an indented block at line 370,syntax_error,True,medium
+error TS1005: '[' expected,syntax_error,True,high
+FAIL src/components/Header.test.js,test_failure,True,medium
+Unexpected end of JSON input at column 67,syntax_error,True,high
+FAIL: test_user_login - assertion failed,test_failure,True,medium
+Test failed: expected true but received true,test_failure,True,medium
+ConfigError: Missing 'version' section in config.yml,config_error,False,medium
+FAILED test_api_response - AssertionError,test_failure,True,medium
+FetchError: request to https://npm.pkg.github.com/api failed,network_error,False,high
+Snapshot does not match stored snapshot for Modal,test_failure,True,medium
+TypeError: Cannot read property 'name' of undefined,runtime_error,True,medium
+"Ran 7 tests, 1 failed, 6 passed",test_failure,True,high
+Error: MONGODB_URI is not defined in .env file,config_error,False,medium
+SyntaxError: invalid syntax at line 688,syntax_error,True,high
+Error: Required config key 'STRIPE_SECRET_KEY' not found,config_error,False,high
+TypeError: document.find is not a function,runtime_error,True,high
+Apache: Invalid configuration directive 'compilerOptions',config_error,False,high
+Invalid credentials in package.json,config_error,False,high
+webpack.config.js: Invalid configuration object,config_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,medium
+FetchError: request to https://npm.pkg.github.com/api failed,network_error,False,high
+gyp ERR! build error during npm install requests,dependency_error,False,medium
+503 Service Temporarily Unavailable (aws-elb),network_error,False,medium
+pip install failed: No matching distribution found for lodash==2.1.3,dependency_error,False,medium
+tsconfig.json: Property 'ServerName' is required,config_error,False,medium
+Error: Cannot find module '@babel/webpack',dependency_error,False,high
+SyntaxError: Unterminated string constant at line 814,syntax_error,True,medium
+error TS1005: '=' expected,syntax_error,True,medium
+go get: module chai not found,dependency_error,False,high
+Cannot find module 'react' from 'server.js',dependency_error,False,high
+error TS1005: '=' expected,syntax_error,True,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+npm ERR! 404 Not Found - express@1.0.0,dependency_error,False,high
+Error: connect ECONNRESET 192.168.1.1:80,network_error,False,high
+NameError: name 'res' is not defined,runtime_error,True,high
+Unexpected end of JSON input at column 57,syntax_error,True,high
+Error: Timeout - Async callback not invoked within 3154ms,test_failure,True,medium
+SyntaxError: Unterminated string constant at line 961,syntax_error,True,high
+✗ should return empty array - Expected object to have property,test_failure,True,high
+504 Gateway Time-out haproxy,network_error,False,medium
+Error: Missing required environment variable MONGODB_URI,config_error,False,high
+fetch failed: NetworkError when attempting to fetch resource from cache.local,network_error,False,high
+composer install failed: eslint requirements could not be resolved,dependency_error,False,high
+12 failing test in user.test.js,test_failure,True,medium
+npm ERR! code ETARGET - version 1.0.0 not found in registry,dependency_error,False,medium
+error: expected ']' before ':' token at line 372,syntax_error,True,medium
+Config validation failed: 'ServerName' must be a number,config_error,False,medium
+IndentationError: expected an indented block at line 506,syntax_error,True,medium
+EADDRINUSE: address already in use :::3000,network_error,False,medium
+ImportError: cannot import name 'Router' from 'numpy',dependency_error,False,high
+FAIL: test_api_response - assertion failed,test_failure,True,medium
+SSH: Connection refused on port 8080,network_error,False,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+unable to access 'https://registry.npmjs.org': Connection timed out,network_error,False,high
+17 failing test in api.test.js,test_failure,True,high
+ReferenceError: x is not defined,runtime_error,True,high
+AttributeError: 'NoneType' object has no attribute 'message',runtime_error,True,high
+Error: connect ECONNRESET 10.0.0.5:8080,network_error,False,medium
+composer install failed: pandas requirements could not be resolved,dependency_error,False,medium
+Error parsing docker-compose.yml: invalid syntax at line 74,config_error,False,medium
+ParseError: Missing closing bracket ':' at line 726,syntax_error,True,high
+tsconfig.json: Property 'host' is required,config_error,False,medium
+Error: getaddrinfo ENOTFOUND localhost,network_error,False,medium
+1 failing test in config.test.js,test_failure,True,high
+fetch failed: NetworkError when attempting to fetch resource from api.example.com,network_error,False,medium
+✗ should return user data - Expected object to have property,test_failure,True,medium
+ZeroDivisionError: division by zero,runtime_error,True,medium
+Invalid credentials in .env,config_error,False,medium
+tsconfig.json: Property 'port' is required,config_error,False,high
+SyntaxError: invalid syntax at line 7,syntax_error,True,medium
+EHOSTUNREACH: No route to host 127.0.0.1,network_error,False,medium
+FAIL src/components/Modal.test.js,test_failure,True,medium
+ERESOLVE unable to resolve dependency tree for requests,dependency_error,False,medium
+SyntaxError: Unexpected token ')' at line 930,syntax_error,True,medium
+error: expected 'return' before 'let' token at line 841,syntax_error,True,high
+ReferenceError: y is not defined,runtime_error,True,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+error: expected '[' before 'class' token at line 970,syntax_error,True,medium
+✕ renders correctly (727 ms),test_failure,True,high
+TypeError: Cannot read property 'data' of undefined,runtime_error,True,medium
+curl: (7) Failed to connect to npm.pkg.github.com port 9092,network_error,False,medium
+ETIMEDOUT: connection timed out to npm.pkg.github.com:3306,network_error,False,high
+FAIL src/components/Footer.test.js,test_failure,True,medium
+SyntaxError: Unexpected token 'class' at line 401,syntax_error,True,medium
+unable to access 'https://api.example.com': Connection timed out,network_error,False,high
+Test failed: expected {} but received null,test_failure,True,high
+KeyError: 'length' not found,runtime_error,True,high
+Error: Invalid configuration - 'database' is required,config_error,False,high
+AttributeError: 'NoneType' object has no attribute 'status',runtime_error,True,high
+gyp ERR! build error during npm install chai,dependency_error,False,high
+Error: Invalid configuration - 'compilerOptions' is required,config_error,False,medium
+Error parsing docker-compose.yml: invalid syntax at line 155,config_error,False,medium
+TypeError: Cannot read properties of null (reading 'id'),runtime_error,True,high
+Cannot find module 'babel' from 'index.js',dependency_error,False,medium
+"Ran 5 tests, 1 failed, 4 passed",test_failure,True,high
+curl: (7) Failed to connect to 127.0.0.1 port 443,network_error,False,high
+"SyntaxError: missing , after argument list",syntax_error,True,medium
+Unexpected end of JSON input at column 24,syntax_error,True,high
+TypeError: 'list' object is not callable,runtime_error,True,high
+Package 'lodash-dev' has no installation candidate,dependency_error,False,high
+ImportError: cannot import name 'Model' from 'express',dependency_error,False,medium
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,medium
+Unexpected end of JSON input at column 58,syntax_error,True,medium
+nginx: configuration file test failed in config.json,config_error,False,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+Package 'eslint-dev' has no installation candidate,dependency_error,False,high
+Package 'pandas-dev' has no installation candidate,dependency_error,False,medium
+Uncaught TypeError: res.split is not a function,runtime_error,True,high
+ReferenceError: window is not defined,runtime_error,True,high
+nginx: configuration file test failed in package.json,config_error,False,high
+SyntaxError: Unexpected token '}' at line 505,syntax_error,True,high
+Unexpected end of JSON input at column 69,syntax_error,True,medium
+✕ renders correctly (4378 ms),test_failure,True,high
+Error: Missing required environment variable REDIS_URL,config_error,False,high
+ESLint: Parsing error unexpected token {,syntax_error,True,medium
+✕ renders correctly (4984 ms),test_failure,True,high
+Missing SMTP_HOST in environment variables,config_error,False,medium
+Could not resolve dependency: peer jest@4.5.1 from package,dependency_error,False,medium
+✕ renders correctly (2447 ms),test_failure,True,medium
+Config validation failed: 'password' must be a boolean,config_error,False,high
+ValueError: invalid literal for int() with base 10: '12.5',runtime_error,True,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,high
+Could not resolve dependency: peer lodash@next from package,dependency_error,False,medium
+SyntaxError: missing = after argument list,syntax_error,True,high
+npm ERR! 404 Not Found - pandas@latest,dependency_error,False,medium
+Error: getaddrinfo ENOTFOUND github.com,network_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 180,config_error,False,medium
+Error: Missing required environment variable PORT,config_error,False,medium
+webpack.config.js: Invalid configuration object,config_error,False,high
+Kubernetes: ConfigMap password not found,config_error,False,high
+ModuleNotFoundError: No module named 'mocha',dependency_error,False,medium
+error TS1005: '[' expected,syntax_error,True,medium
+npm ERR! code ETARGET - version latest not found in registry,dependency_error,False,high
+SyntaxError: Unexpected token 'class' at line 505,syntax_error,True,high
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,high
+webpack.config.js: Invalid configuration object,config_error,False,high
+jest test suite failed with 16 errors,test_failure,True,high
+ValueError: invalid literal for int() with base 10: 'null',runtime_error,True,high
+"Ran 15 tests, 1 failed, 14 passed",test_failure,True,medium
+Error reading config: YAML parse error at line 26,config_error,False,high
+nginx: configuration file test failed in config.json,config_error,False,medium
+SSH: Connection refused on port 3306,network_error,False,high
+tsconfig.json: Property 'password' is required,config_error,False,high
+composer install failed: react requirements could not be resolved,dependency_error,False,medium
+KeyError: 'children' not found,runtime_error,True,high
+Could not resolve dependency: peer mocha@2.1.3 from package,dependency_error,False,high
+ImportError: cannot import name 'Router' from 'requests',dependency_error,False,medium
+AssertionError: Expected {} but got false,test_failure,True,medium
+ParseError: Missing closing bracket 'function' at line 212,syntax_error,True,medium
+SyntaxError: invalid syntax at line 207,syntax_error,True,medium
+"Ran 19 tests, 1 failed, 18 passed",test_failure,True,medium
+Unexpected end of JSON input at column 69,syntax_error,True,high
+ImportError: cannot import name 'Controller' from 'mocha',dependency_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 196,config_error,False,high
+Uncaught TypeError: item.reduce is not a function,runtime_error,True,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+npm ERR! 404 Not Found - chai@16.8.0,dependency_error,False,medium
+IndexError: list index out of range,runtime_error,True,high
+ZeroDivisionError: division by zero,runtime_error,True,medium
+ETIMEDOUT: connection timed out to registry.npmjs.org:8080,network_error,False,high
+Request failed with status code 504,network_error,False,high
+FetchError: request to https://github.com/api failed,network_error,False,high
+Could not resolve dependency: peer django@next from package,dependency_error,False,medium
+error TS1005: 'let' expected,syntax_error,True,medium
+Error: Cannot find module '@babel/mocha',dependency_error,False,high
+webpack.config.js: Invalid configuration object,config_error,False,medium
+✗ should return status 200 - Expected object to have property,test_failure,True,high
+ECONNREFUSED: Connection refused at github.com:5432,network_error,False,high
+502 Bad Gateway - upstream prematurely closed connection to npm.pkg.github.com,network_error,False,high
+"ENOENT: no such file or directory, open 'config.json'",config_error,False,high
+KeyError: 'data' not found,runtime_error,True,high
+Config validation failed: 'port' must be a boolean,config_error,False,medium
+TypeError: document.filter is not a function,runtime_error,True,high
+ParseError: Missing closing bracket '{' at line 406,syntax_error,True,medium
+Error: Invalid configuration - 'port' is required,config_error,False,high
+DNS lookup failed: SERVFAIL for api.example.com,network_error,False,high
+503 Service Temporarily Unavailable (haproxy),network_error,False,high
+Could not resolve dependency: peer django@16.8.0 from package,dependency_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching requests,dependency_error,False,high
+ETIMEDOUT: connection timed out to registry.npmjs.org:3306,network_error,False,medium
+Error parsing docker-compose.yml: invalid syntax at line 2,config_error,False,medium
+Cannot find module 'flask' from 'app.js',dependency_error,False,medium
+ECONNREFUSED: Connection refused at localhost:9092,network_error,False,medium
+AssertionError: Expected undefined but got [1],test_failure,True,high
+Error: Invalid configuration - 'apiKey' is required,config_error,False,high
+503 Service Temporarily Unavailable (aws-elb),network_error,False,medium
+ESLint: Parsing error unexpected token let,syntax_error,True,medium
+tsconfig.json: Property 'version' is required,config_error,False,high
+502 Bad Gateway - upstream prematurely closed connection to npm.pkg.github.com,network_error,False,medium
+error: expected '(' before ';' token at line 149,syntax_error,True,medium
+webpack.config.js: Invalid configuration object,config_error,False,medium
+composer install failed: lodash requirements could not be resolved,dependency_error,False,high
+SyntaxError: missing ) after argument list,syntax_error,True,medium
+"Expected: {}, Received: null",test_failure,True,high
+curl: (7) Failed to connect to db.internal port 9092,network_error,False,high
+npm ERR! 404 Not Found - typescript@1.0.0,dependency_error,False,medium
+webpack.config.js: Invalid configuration object,config_error,False,medium
+tsconfig.json: Property 'compilerOptions' is required,config_error,False,high
+error TS1005: 'class' expected,syntax_error,True,high
+SyntaxError: Unexpected token '[' at line 722,syntax_error,True,high
+Uncaught TypeError: data.filter is not a function,runtime_error,True,medium
+Package 'react-dev' has no installation candidate,dependency_error,False,medium
+ECONNABORTED: timeout of 60000ms exceeded,network_error,False,medium
+Error: AWS_ACCESS_KEY_ID is not defined in .env file,config_error,False,medium
+Error: Invalid configuration - 'version' is required,config_error,False,medium
+pip install failed: No matching distribution found for django==latest,dependency_error,False,high
+SyntaxError: invalid syntax at line 482,syntax_error,True,high
+ECONNABORTED: timeout of 60000ms exceeded,network_error,False,medium
+npm WARN deprecated typescript@18.2.0 has known vulnerabilities,dependency_error,False,high
+Error: Timeout - Async callback not invoked within 2223ms,test_failure,True,medium
+FAIL: test_user_login - assertion failed,test_failure,True,high
+composer install failed: babel requirements could not be resolved,dependency_error,False,high
+TypeError: req.join is not a function,runtime_error,True,high
+Apache: Invalid configuration directive 'password',config_error,False,medium
+jest test suite failed with 6 errors,test_failure,True,medium
+ERESOLVE unable to resolve dependency tree for typescript,dependency_error,False,high
+KeyError: 'value' not found,runtime_error,True,medium
+FAIL: test_user_login - assertion failed,test_failure,True,high
+TypeError: item.forEach is not a function,runtime_error,True,high
+FAIL src/components/Footer.test.js,test_failure,True,medium
+SyntaxError: Unterminated string constant at line 365,syntax_error,True,medium
+TypeError: 'dict' object is not callable,runtime_error,True,high
+error TS1005: ':' expected,syntax_error,True,medium
+ModuleNotFoundError: No module named 'eslint',dependency_error,False,high
+EADDRINUSE: address already in use :::3000,network_error,False,medium
+unable to access 'https://127.0.0.1': Connection timed out,network_error,False,medium
+Error: Missing required environment variable AWS_ACCESS_KEY_ID,config_error,False,medium
+"Ran 6 tests, 1 failed, 5 passed",test_failure,True,high
+npm ERR! code ETARGET - version next not found in registry,dependency_error,False,high
+19 failing test in helper.test.js,test_failure,True,high
+503 Service Temporarily Unavailable (aws-elb),network_error,False,high
+Error: Timeout - Async callback not invoked within 2338ms,test_failure,True,high
+IndexError: list index out of range,runtime_error,True,high
+ConfigError: Missing 'compilerOptions' section in config.yml,config_error,False,high
+FAILED test_calculate_sum - AssertionError,test_failure,True,medium
+Package 'jest-dev' has no installation candidate,dependency_error,False,high
+Test failed: expected false but received [1],test_failure,True,medium
+FAIL: test_password_validation - assertion failed,test_failure,True,high
+ESLint: Parsing error unexpected token class,syntax_error,True,high
+Request failed with status code 502,network_error,False,medium
+Package 'mocha-dev' has no installation candidate,dependency_error,False,high
+yarn add failed: ESOCKETTIMEDOUT while fetching flask,dependency_error,False,high
+NameError: name 'config' is not defined,runtime_error,True,high
+SyntaxError: Unexpected token 'let' at line 466,syntax_error,True,high
+ReferenceError: user is not defined,runtime_error,True,medium
+"ENOENT: no such file or directory, open 'nginx.conf'",config_error,False,high
+"AssertionError: Expected ""hello"" but got 4",test_failure,True,high
+SyntaxError: Unterminated string constant at line 205,syntax_error,True,high
+npm ERR! code ETARGET - version latest not found in registry,dependency_error,False,high
+SyntaxError: Unterminated string constant at line 614,syntax_error,True,medium
+Test failed: expected 404 but received 403,test_failure,True,high
+Error: Required config key 'AWS_ACCESS_KEY_ID' not found,config_error,False,medium
+"Test failed: expected {} but received ""world""",test_failure,True,high
+unable to access 'https://api.example.com': Connection timed out,network_error,False,high
+TypeError: Cannot read properties of null (reading 'length'),runtime_error,True,high
+"Expected: true, Received: 4",test_failure,True,high
+pip install failed: No matching distribution found for django==0.9.1,dependency_error,False,high
+TypeError: Cannot read properties of null (reading 'type'),runtime_error,True,high
+✕ renders correctly (1816 ms),test_failure,True,medium
+FAIL src/components/Header.test.js,test_failure,True,high
+IndexError: list index out of range,runtime_error,True,high
+IndexError: list index out of range,runtime_error,True,medium
+ECONNREFUSED: Connection refused at api.example.com:3000,network_error,False,high
+IndexError: list index out of range,runtime_error,True,medium
+npm ERR! 404 Not Found - eslint@18.2.0,dependency_error,False,high
+Unexpected end of JSON input at column 46,syntax_error,True,medium
+Apache: Invalid configuration directive 'port',config_error,False,high
+npm ERR! 404 Not Found - jest@16.8.0,dependency_error,False,medium
+SyntaxError: missing : after argument list,syntax_error,True,medium
+ETIMEDOUT: connection timed out to npm.pkg.github.com:3000,network_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+ECONNREFUSED: Connection refused at db.internal:8080,network_error,False,high
+EADDRINUSE: address already in use :::3000,network_error,False,high
+"ENOENT: no such file or directory, open 'docker-compose.yml'",config_error,False,medium
+composer install failed: react requirements could not be resolved,dependency_error,False,medium
+IndexError: list index out of range,runtime_error,True,medium
+ESLint: Parsing error unexpected token class,syntax_error,True,high
+TypeError: window.find is not a function,runtime_error,True,medium
+TypeError: Cannot read property 'name' of undefined,runtime_error,True,high
+2 failing test in config.test.js,test_failure,True,medium
+ImportError: cannot import name 'Model' from 'eslint',dependency_error,False,high
+Invalid credentials in nginx.conf,config_error,False,high
+ParseError: Missing closing bracket '{' at line 731,syntax_error,True,high
+ConfigError: Missing 'compilerOptions' section in config.yml,config_error,False,medium
+Could not resolve dependency: peer chai@next from package,dependency_error,False,high
+jest test suite failed with 20 errors,test_failure,True,medium
+SSH: Connection refused on port 443,network_error,False,medium
+Request failed with status code 429,network_error,False,high
+EADDRINUSE: address already in use :::3306,network_error,False,medium
+ReferenceError: module is not defined,runtime_error,True,high
+ImportError: cannot import name 'View' from 'mocha',dependency_error,False,medium
+SyntaxError: invalid syntax at line 872,syntax_error,True,medium
+SyntaxError: missing = after argument list,syntax_error,True,high
+npm WARN deprecated typescript@1.0.0 has known vulnerabilities,dependency_error,False,high
+SyntaxError: invalid syntax at line 664,syntax_error,True,high
+SyntaxError: invalid syntax at line 318,syntax_error,True,medium
+Config validation failed: 'password' must be a object,config_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching express,dependency_error,False,high
+ESLint: Parsing error unexpected token const,syntax_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+✗ should return empty array - Expected object to have property,test_failure,True,medium
+Cannot find module 'babel' from 'utils.js',dependency_error,False,high
+TypeError: Cannot read property 'length' of undefined,runtime_error,True,high
+ModuleNotFoundError: No module named 'chai',dependency_error,False,high
+SyntaxError: Unterminated string constant at line 286,syntax_error,True,medium
+error TS7202: Cannot find name 'config',syntax_error,True,high
+ParseError: Missing closing bracket 'var' at line 889,syntax_error,True,high
+npm ERR! code ETARGET - version 16.8.0 not found in registry,dependency_error,False,medium
+go get: module chai not found,dependency_error,False,high
+error TS1005: 'var' expected,syntax_error,True,medium
+✗ should return empty array - Expected object to have property,test_failure,True,medium
+ValueError: invalid literal for int() with base 10: 'false',runtime_error,True,medium
+504 Gateway Time-out nginx,network_error,False,high
+"ENOENT: no such file or directory, open 'docker-compose.yml'",config_error,False,medium
+TypeError: 'list' object is not callable,runtime_error,True,high
+✕ renders correctly (2934 ms),test_failure,True,medium
+pip install failed: No matching distribution found for requests==4.5.1,dependency_error,False,medium
+Error: getaddrinfo ENOTFOUND npm.pkg.github.com,network_error,False,high
+504 Gateway Time-out apache,network_error,False,medium
+503 Service Temporarily Unavailable (nginx),network_error,False,high
+504 Gateway Time-out haproxy,network_error,False,high
+Error: getaddrinfo ENOTFOUND registry.npmjs.org,network_error,False,high
+Error: connect ECONNRESET 10.0.0.5:80,network_error,False,medium
+Request failed with status code 429,network_error,False,medium
+Cannot find module 'numpy' from 'config.js',dependency_error,False,high
+ParseError: Missing closing bracket 'function' at line 388,syntax_error,True,high
+error TS3946: Cannot find name 'count',syntax_error,True,high
+fetch failed: NetworkError when attempting to fetch resource from 127.0.0.1,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching express,dependency_error,False,high
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,medium
+ReferenceError: document is not defined,runtime_error,True,medium
+504 Gateway Time-out apache,network_error,False,high
+IndentationError: expected an indented block at line 820,syntax_error,True,medium
+Invalid credentials in nginx.conf,config_error,False,medium
+ESLint: Parsing error unexpected token const,syntax_error,True,medium
+npm ERR! 404 Not Found - requests@1.0.0,dependency_error,False,high
+npm ERR! code ETARGET - version 18.2.0 not found in registry,dependency_error,False,high
+ESLint: Parsing error unexpected token =,syntax_error,True,high
+10 failing test in database.test.js,test_failure,True,medium
+composer install failed: chai requirements could not be resolved,dependency_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+Uncaught TypeError: req.map is not a function,runtime_error,True,high
+composer install failed: express requirements could not be resolved,dependency_error,False,medium
+FAIL: test_password_validation - assertion failed,test_failure,True,high
+Unexpected end of JSON input at column 60,syntax_error,True,medium
+FAIL: test_data_parsing - assertion failed,test_failure,True,medium
+IndentationError: expected an indented block at line 555,syntax_error,True,medium
+6 failing test in auth.test.js,test_failure,True,high
+Unexpected end of JSON input at column 95,syntax_error,True,high
+TypeError: Cannot read properties of null (reading 'length'),runtime_error,True,medium
+jest test suite failed with 8 errors,test_failure,True,high
+ParseError: Missing closing bracket '{' at line 806,syntax_error,True,high
+ESLint: Parsing error unexpected token class,syntax_error,True,medium
+KeyError: 'name' not found,runtime_error,True,high
+ESLint: Parsing error unexpected token return,syntax_error,True,high
+Test failed: expected 5 but received 403,test_failure,True,medium
+ValueError: invalid literal for int() with base 10: 'null',runtime_error,True,high
+Package 'pandas-dev' has no installation candidate,dependency_error,False,high
+pip install failed: No matching distribution found for chai==2.1.3,dependency_error,False,high
+KeyError: 'name' not found,runtime_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+503 Service Temporarily Unavailable (nginx),network_error,False,medium
+IndentationError: expected an indented block at line 656,syntax_error,True,high
+18 failing test in config.test.js,test_failure,True,high
+Could not resolve dependency: peer flask@0.9.1 from package,dependency_error,False,high
+fetch failed: NetworkError when attempting to fetch resource from github.com,network_error,False,medium
+Missing JWT_SECRET in environment variables,config_error,False,medium
+KeyError: 'type' not found,runtime_error,True,medium
+composer install failed: flask requirements could not be resolved,dependency_error,False,medium
+ESLint: Parsing error unexpected token let,syntax_error,True,medium
+Error reading config: YAML parse error at line 34,config_error,False,medium
+ECONNREFUSED: Connection refused at cache.local:22,network_error,False,high
+pip install failed: No matching distribution found for requests==next,dependency_error,False,high
+Unexpected end of JSON input at column 1,syntax_error,True,high
+Error: Cannot find module '@babel/pandas',dependency_error,False,high
+error: expected 'const' before '{' token at line 246,syntax_error,True,high
+npm ERR! 404 Not Found - webpack@1.0.0,dependency_error,False,medium
+Kubernetes: ConfigMap version not found,config_error,False,medium
+"ENOENT: no such file or directory, open '.env'",config_error,False,high
+TypeError: Cannot read property 'data' of undefined,runtime_error,True,high
+Config validation failed: 'port' must be a object,config_error,False,high
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+KeyError: 'name' not found,runtime_error,True,high
+KeyError: 'message' not found,runtime_error,True,high
+ValueError: invalid literal for int() with base 10: 'false',runtime_error,True,medium
+go get: module typescript not found,dependency_error,False,high
+9 failing test in database.test.js,test_failure,True,medium
+FetchError: request to https://registry.npmjs.org/api failed,network_error,False,high
+18 failing test in auth.test.js,test_failure,True,high
+KeyError: 'status' not found,runtime_error,True,high
+nginx: configuration file test failed in nginx.conf,config_error,False,medium
+tsconfig.json: Property 'port' is required,config_error,False,medium
+ReferenceError: res is not defined,runtime_error,True,medium
+ParseError: Missing closing bracket 'function' at line 304,syntax_error,True,medium
+4 failing test in utils.test.js,test_failure,True,high
+TypeError: 'dict' object is not callable,runtime_error,True,medium
+go get: module chai not found,dependency_error,False,medium
+ECONNREFUSED: Connection refused at localhost:443,network_error,False,high
+npm ERR! code ETARGET - version 0.9.1 not found in registry,dependency_error,False,high
+TypeError: module.find is not a function,runtime_error,True,high
+Error: Cannot find module '@babel/webpack',dependency_error,False,high
+TypeError: Cannot read property 'length' of undefined,runtime_error,True,high
+npm ERR! code ETARGET - version 4.5.1 not found in registry,dependency_error,False,high
+Error: Timeout - Async callback not invoked within 497ms,test_failure,True,high
+TypeError: Cannot read property 'type' of undefined,runtime_error,True,high
+ImportError: cannot import name 'View' from 'requests',dependency_error,False,high
+TypeError: req.reduce is not a function,runtime_error,True,high
+504 Gateway Time-out nginx,network_error,False,medium
+Error parsing docker-compose.yml: invalid syntax at line 19,config_error,False,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+AssertionError: Expected undefined but got null,test_failure,True,high
+✗ should return user data - Expected object to have property,test_failure,True,medium
+npm ERR! 404 Not Found - requests@latest,dependency_error,False,high
+error TS1005: '}' expected,syntax_error,True,medium
+ImportError: cannot import name 'Router' from 'chai',dependency_error,False,high
+Error parsing docker-compose.yml: invalid syntax at line 110,config_error,False,high
+nginx: configuration file test failed in nginx.conf,config_error,False,medium
+Error: Invalid configuration - 'port' is required,config_error,False,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+Unexpected end of JSON input at column 62,syntax_error,True,high
+FAILED test_data_parsing - AssertionError,test_failure,True,high
+Config validation failed: 'password' must be a array,config_error,False,high
+5 failing test in api.test.js,test_failure,True,high
+error TS1005: 'function' expected,syntax_error,True,high
+Request failed with status code 502,network_error,False,medium
+"ENOENT: no such file or directory, open 'settings.json'",config_error,False,high
+DNS lookup failed: SERVFAIL for 127.0.0.1,network_error,False,high
+Error: getaddrinfo ENOTFOUND api.example.com,network_error,False,high
+FAIL src/components/Sidebar.test.js,test_failure,True,medium
+"Ran 6 tests, 1 failed, 5 passed",test_failure,True,medium
+nginx: configuration file test failed in settings.json,config_error,False,high
+ESLint: Parsing error unexpected token (,syntax_error,True,high
+EHOSTUNREACH: No route to host github.com,network_error,False,high
+AttributeError: 'NoneType' object has no attribute 'value',runtime_error,True,high
+webpack.config.js: Invalid configuration object,config_error,False,high
+Error: Invalid configuration - 'port' is required,config_error,False,medium
+go get: module webpack not found,dependency_error,False,high
+SyntaxError: invalid syntax at line 485,syntax_error,True,medium
+Uncaught TypeError: item.split is not a function,runtime_error,True,medium
+TypeError: 'dict' object is not callable,runtime_error,True,high
+Unexpected end of JSON input at column 12,syntax_error,True,high
+Invalid credentials in .env,config_error,False,high
+FAIL: test_password_validation - assertion failed,test_failure,True,high
+npm ERR! code ETARGET - version 2.1.3 not found in registry,dependency_error,False,high
+IndexError: list index out of range,runtime_error,True,medium
+npm WARN deprecated mocha@16.8.0 has known vulnerabilities,dependency_error,False,medium
+Error reading config: YAML parse error at line 179,config_error,False,medium
+SyntaxError: Unexpected token 'class' at line 743,syntax_error,True,medium
+TypeError: item.reduce is not a function,runtime_error,True,medium
+ZeroDivisionError: division by zero,runtime_error,True,high
+"Ran 13 tests, 1 failed, 12 passed",test_failure,True,medium
+nginx: configuration file test failed in tsconfig.json,config_error,False,medium
+TypeError: 'dict' object is not callable,runtime_error,True,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching webpack,dependency_error,False,medium
+npm WARN deprecated typescript@latest has known vulnerabilities,dependency_error,False,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,medium
+Error parsing docker-compose.yml: invalid syntax at line 27,config_error,False,high
+Error: Timeout - Async callback not invoked within 3731ms,test_failure,True,high
+SyntaxError: invalid syntax at line 737,syntax_error,True,medium
+IndentationError: expected an indented block at line 616,syntax_error,True,high
+webpack.config.js: Invalid configuration object,config_error,False,medium
+Failed to fetch: net::ERR_NAME_NOT_RESOLVED,network_error,False,medium
+ESLint: Parsing error unexpected token :,syntax_error,True,high
+nginx: configuration file test failed in tsconfig.json,config_error,False,medium
+tsconfig.json: Property 'host' is required,config_error,False,medium
+error TS7861: Cannot find name 'count',syntax_error,True,high
+Error: Invalid configuration - 'compilerOptions' is required,config_error,False,medium
+go get: module jest not found,dependency_error,False,medium
+11 failing test in auth.test.js,test_failure,True,high
+EHOSTUNREACH: No route to host registry.npmjs.org,network_error,False,high
+EADDRINUSE: address already in use :::80,network_error,False,high
+SyntaxError: Unterminated string constant at line 126,syntax_error,True,high
+502 Bad Gateway - upstream prematurely closed connection to npm.pkg.github.com,network_error,False,medium
+✕ renders correctly (1346 ms),test_failure,True,high
+FetchError: request to https://localhost/api failed,network_error,False,medium
+pip install failed: No matching distribution found for requests==18.2.0,dependency_error,False,medium
+error: expected ':' before '=' token at line 757,syntax_error,True,high
+ESLint: Parsing error unexpected token return,syntax_error,True,high
+ReferenceError: config is not defined,runtime_error,True,medium
+tsconfig.json: Property 'apiKey' is required,config_error,False,high
+Error: Timeout - Async callback not invoked within 3037ms,test_failure,True,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+pip install failed: No matching distribution found for webpack==next,dependency_error,False,high
+5 failing test in user.test.js,test_failure,True,high
+IndexError: list index out of range,runtime_error,True,medium
+ParseError: Missing closing bracket 'let' at line 812,syntax_error,True,high
+pip install failed: No matching distribution found for eslint==latest,dependency_error,False,medium
+ECONNREFUSED: Connection refused at registry.npmjs.org:3306,network_error,False,high
+Error: Cannot find module '@babel/django',dependency_error,False,high
+Request failed with status code 429,network_error,False,high
+TypeError: Cannot read properties of null (reading 'id'),runtime_error,True,medium
+NameError: name 'user' is not defined,runtime_error,True,high
+yarn add failed: ESOCKETTIMEDOUT while fetching flask,dependency_error,False,medium
+"Ran 11 tests, 1 failed, 10 passed",test_failure,True,high
+Invalid credentials in docker-compose.yml,config_error,False,high
+Error: Timeout - Async callback not invoked within 4864ms,test_failure,True,high
+HTTP Error 503: Gateway Timeout,network_error,False,medium
+EHOSTUNREACH: No route to host npm.pkg.github.com,network_error,False,high
+Invalid credentials in docker-compose.yml,config_error,False,high
+FAIL: test_api_response - assertion failed,test_failure,True,high
+ValueError: invalid literal for int() with base 10: 'null',runtime_error,True,medium
+SyntaxError: Unterminated string constant at line 273,syntax_error,True,medium
+IndentationError: expected an indented block at line 937,syntax_error,True,medium
+ModuleNotFoundError: No module named 'django',dependency_error,False,high
+SyntaxError: Unterminated string constant at line 189,syntax_error,True,high
+gyp ERR! build error during npm install lodash,dependency_error,False,high
+Apache: Invalid configuration directive 'database',config_error,False,high
+Invalid credentials in docker-compose.yml,config_error,False,high
+Error: Missing required environment variable PORT,config_error,False,high
+EADDRINUSE: address already in use :::27017,network_error,False,high
+AssertionError: Expected {} but got 403,test_failure,True,high
+nginx: configuration file test failed in config.json,config_error,False,high
+504 Gateway Time-out cloudflare,network_error,False,medium
+Package 'chai-dev' has no installation candidate,dependency_error,False,medium
+TypeError: y.filter is not a function,runtime_error,True,medium
+Error: Invalid configuration - 'port' is required,config_error,False,medium
+fetch failed: NetworkError when attempting to fetch resource from db.internal,network_error,False,high
+SyntaxError: Unterminated string constant at line 156,syntax_error,True,high
+ECONNREFUSED: Connection refused at cache.local:3000,network_error,False,medium
+unable to access 'https://db.internal': Connection timed out,network_error,False,high
+Error: Invalid configuration - 'database' is required,config_error,False,high
+Kubernetes: ConfigMap ServerName not found,config_error,False,medium
+Could not resolve dependency: peer numpy@1.0.0 from package,dependency_error,False,high
+error TS1005: 'function' expected,syntax_error,True,medium
+fetch failed: NetworkError when attempting to fetch resource from registry.npmjs.org,network_error,False,medium
+npm WARN deprecated webpack@4.5.1 has known vulnerabilities,dependency_error,False,high
+error TS1005: 'const' expected,syntax_error,True,medium
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+ValueError: invalid literal for int() with base 10: 'false',runtime_error,True,high
+error TS3482: Cannot find name 'config',syntax_error,True,medium
+npm ERR! 404 Not Found - numpy@18.2.0,dependency_error,False,high
+FetchError: request to https://localhost/api failed,network_error,False,high
+pip install failed: No matching distribution found for lodash==4.5.1,dependency_error,False,high
+KeyError: 'length' not found,runtime_error,True,high
+jest test suite failed with 20 errors,test_failure,True,medium
+EADDRINUSE: address already in use :::5432,network_error,False,high
+EHOSTUNREACH: No route to host 127.0.0.1,network_error,False,high
+unable to access 'https://cache.local': Connection timed out,network_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+2 failing test in api.test.js,test_failure,True,high
+gyp ERR! build error during npm install numpy,dependency_error,False,high
+SyntaxError: Unexpected token 'var' at line 831,syntax_error,True,medium
+ValueError: invalid literal for int() with base 10: 'undefined',runtime_error,True,high
+pip install failed: No matching distribution found for express==18.2.0,dependency_error,False,high
+go get: module typescript not found,dependency_error,False,high
+ECONNREFUSED: Connection refused at npm.pkg.github.com:443,network_error,False,medium
+error: expected '[' before ']' token at line 771,syntax_error,True,high
+TypeError: req.join is not a function,runtime_error,True,high
+ReferenceError: module is not defined,runtime_error,True,high
+SyntaxError: Unterminated string constant at line 901,syntax_error,True,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching requests,dependency_error,False,high
+composer install failed: chai requirements could not be resolved,dependency_error,False,medium
+Unexpected end of JSON input at column 54,syntax_error,True,medium
+ReferenceError: res is not defined,runtime_error,True,high
+TypeError: 'tuple' object is not callable,runtime_error,True,medium
+SyntaxError: Unexpected token '[' at line 891,syntax_error,True,high
+SyntaxError: Unexpected token 'const' at line 902,syntax_error,True,medium
+Unexpected end of JSON input at column 44,syntax_error,True,medium
+SyntaxError: missing ] after argument list,syntax_error,True,high
+ESLint: Parsing error unexpected token (,syntax_error,True,high
+TypeError: y.find is not a function,runtime_error,True,high
+Invalid credentials in docker-compose.yml,config_error,False,high
+FAIL: test_calculate_sum - assertion failed,test_failure,True,medium
+2 failing test in utils.test.js,test_failure,True,medium
+HTTP Error 503: Too Many Requests,network_error,False,high
+curl: (7) Failed to connect to localhost port 443,network_error,False,high
+Error: Invalid configuration - 'ServerName' is required,config_error,False,medium
+NameError: name 'item' is not defined,runtime_error,True,medium
+✗ should return error message - Expected object to have property,test_failure,True,medium
+FAILED test_calculate_sum - AssertionError,test_failure,True,medium
+ECONNABORTED: timeout of 10000ms exceeded,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching django,dependency_error,False,medium
+SyntaxError: missing } after argument list,syntax_error,True,high
+Apache: Invalid configuration directive 'database',config_error,False,medium
+TypeError: Cannot read property 'name' of undefined,runtime_error,True,high
+fetch failed: NetworkError when attempting to fetch resource from 127.0.0.1,network_error,False,medium
+Error: Missing required environment variable STRIPE_SECRET_KEY,config_error,False,medium
+TypeError: Cannot read property 'data' of undefined,runtime_error,True,high
+SSH: Connection refused on port 6379,network_error,False,medium
+webpack.config.js: Invalid configuration object,config_error,False,high
+error TS1005: 'return' expected,syntax_error,True,medium
+Could not resolve dependency: peer express@0.9.1 from package,dependency_error,False,high
+ESLint: Parsing error unexpected token ),syntax_error,True,high
+Invalid credentials in config.json,config_error,False,medium
+KeyError: 'type' not found,runtime_error,True,high
+ReferenceError: res is not defined,runtime_error,True,high
+AssertionError: Expected 10 but got false,test_failure,True,medium
+IndexError: list index out of range,runtime_error,True,high
+503 Service Temporarily Unavailable (cloudflare),network_error,False,medium
+Cannot find module 'react' from 'app.js',dependency_error,False,medium
+Uncaught TypeError: window.map is not a function,runtime_error,True,medium
+jest test suite failed with 19 errors,test_failure,True,high
+Config validation failed: 'host' must be a object,config_error,False,medium
+Test failed: expected true but received null,test_failure,True,medium
+Uncaught TypeError: x.includes is not a function,runtime_error,True,medium
+Package 'chai-dev' has no installation candidate,dependency_error,False,high
+✕ renders correctly (597 ms),test_failure,True,medium
+ECONNREFUSED: Connection refused at npm.pkg.github.com:22,network_error,False,medium
+TypeError: x.reduce is not a function,runtime_error,True,high
+HTTP Error 503: Bad Gateway,network_error,False,high
+TypeError: Cannot read properties of null (reading 'id'),runtime_error,True,high
+fetch failed: NetworkError when attempting to fetch resource from registry.npmjs.org,network_error,False,medium
+composer install failed: lodash requirements could not be resolved,dependency_error,False,high
+ImportError: cannot import name 'View' from 'mocha',dependency_error,False,medium
+KeyError: 'value' not found,runtime_error,True,high
+Uncaught TypeError: module.includes is not a function,runtime_error,True,high
+"Expected: undefined, Received: 403",test_failure,True,medium
+go get: module chai not found,dependency_error,False,high
+ParseError: Missing closing bracket '=' at line 622,syntax_error,True,high
+ConfigError: Missing 'password' section in config.yml,config_error,False,medium
+error: expected ']' before '(' token at line 447,syntax_error,True,medium
+Error: Missing required environment variable AWS_ACCESS_KEY_ID,config_error,False,medium
+ReferenceError: x is not defined,runtime_error,True,medium
+Package 'react-dev' has no installation candidate,dependency_error,False,high
+HTTP Error 504: Not Found,network_error,False,high
+Package 'mocha-dev' has no installation candidate,dependency_error,False,high
+SyntaxError: invalid syntax at line 489,syntax_error,True,medium
+error TS8547: Cannot find name 'res',syntax_error,True,medium
+FAILED test_password_validation - AssertionError,test_failure,True,medium
+error: expected ']' before 'return' token at line 63,syntax_error,True,high
+"Ran 19 tests, 1 failed, 18 passed",test_failure,True,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+unable to access 'https://registry.npmjs.org': Connection timed out,network_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching jest,dependency_error,False,high
+ConfigError: Missing 'version' section in config.yml,config_error,False,medium
+Missing SECRET_KEY in environment variables,config_error,False,medium
+"Ran 20 tests, 1 failed, 19 passed",test_failure,True,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+Unexpected end of JSON input at column 54,syntax_error,True,medium
+TypeError: Cannot read property 'status' of undefined,runtime_error,True,high
+DNS lookup failed: SERVFAIL for cache.local,network_error,False,medium
+unable to access 'https://npm.pkg.github.com': Connection timed out,network_error,False,high
+TypeError: Cannot read property 'status' of undefined,runtime_error,True,high
+Unexpected end of JSON input at column 25,syntax_error,True,medium
+Error: Invalid configuration - 'apiKey' is required,config_error,False,high
+error TS1005: 'class' expected,syntax_error,True,high
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+ETIMEDOUT: connection timed out to github.com:443,network_error,False,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+"Ran 20 tests, 1 failed, 19 passed",test_failure,True,high
+✕ renders correctly (2978 ms),test_failure,True,medium
+npm ERR! 404 Not Found - typescript@18.2.0,dependency_error,False,medium
+SyntaxError: invalid syntax at line 94,syntax_error,True,high
+Config validation failed: 'compilerOptions' must be a boolean,config_error,False,high
+ReferenceError: config is not defined,runtime_error,True,medium
+TypeError: 'int' object is not callable,runtime_error,True,medium
+TypeError: 'str' object is not callable,runtime_error,True,high
+error TS2769: Cannot find name 'user',syntax_error,True,medium
+ESLint: Parsing error unexpected token ),syntax_error,True,medium
+✗ should return user data - Expected object to have property,test_failure,True,high
+nginx: configuration file test failed in config.json,config_error,False,high
+ConfigurationError: Invalid config file format in settings.json,config_error,False,medium
+Error: Missing required environment variable DATABASE_URL,config_error,False,medium
+Kubernetes: ConfigMap port not found,config_error,False,medium
+AssertionError: Expected 404 but got 403,test_failure,True,high
+EHOSTUNREACH: No route to host api.example.com,network_error,False,high
+TypeError: config.reduce is not a function,runtime_error,True,medium
+ESLint: Parsing error unexpected token function,syntax_error,True,medium
+Error: Missing required environment variable AWS_ACCESS_KEY_ID,config_error,False,high
+TypeError: Cannot read properties of null (reading 'name'),runtime_error,True,high
+Error: connect ECONNRESET 192.168.1.1:6379,network_error,False,medium
+SyntaxError: invalid syntax at line 995,syntax_error,True,high
+"Ran 16 tests, 1 failed, 15 passed",test_failure,True,medium
+NameError: name 'user' is not defined,runtime_error,True,high
+error TS1005: '}' expected,syntax_error,True,high
+Uncaught TypeError: config.reduce is not a function,runtime_error,True,high
+tsconfig.json: Property 'host' is required,config_error,False,high
+TypeError: item.split is not a function,runtime_error,True,high
+TypeError: Cannot read properties of null (reading 'status'),runtime_error,True,high
+TypeError: y.join is not a function,runtime_error,True,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+"AssertionError: Expected 10 but got {""a"":1}",test_failure,True,medium
+ERESOLVE unable to resolve dependency tree for eslint,dependency_error,False,medium
+FAIL: test_api_response - assertion failed,test_failure,True,high
+AssertionError: Expected null but got 4,test_failure,True,medium
+Package 'eslint-dev' has no installation candidate,dependency_error,False,medium
+go get: module mocha not found,dependency_error,False,medium
+2 failing test in user.test.js,test_failure,True,high
+TypeError: Cannot read property 'length' of undefined,runtime_error,True,high
+TypeError: Cannot read properties of null (reading 'name'),runtime_error,True,high
+EHOSTUNREACH: No route to host npm.pkg.github.com,network_error,False,high
+Invalid credentials in .env,config_error,False,medium
+"Test failed: expected 5 but received ""world""",test_failure,True,medium
+IndexError: list index out of range,runtime_error,True,high
+✕ renders correctly (993 ms),test_failure,True,medium
+Unexpected end of JSON input at column 10,syntax_error,True,high
+SyntaxError: invalid syntax at line 784,syntax_error,True,medium
+ReferenceError: data is not defined,runtime_error,True,medium
+SyntaxError: invalid syntax at line 60,syntax_error,True,medium
+SSH: Connection refused on port 443,network_error,False,medium
+ConfigError: Missing 'password' section in config.yml,config_error,False,medium
+nginx: configuration file test failed in nginx.conf,config_error,False,high
+TypeError: Cannot read property 'id' of undefined,runtime_error,True,high
+composer install failed: express requirements could not be resolved,dependency_error,False,high
+yarn add failed: ESOCKETTIMEDOUT while fetching django,dependency_error,False,high
+Config validation failed: 'version' must be a number,config_error,False,medium
+Error: Timeout - Async callback not invoked within 4117ms,test_failure,True,medium
+AssertionError: Expected [] but got 403,test_failure,True,medium
+Invalid credentials in settings.json,config_error,False,medium
+ModuleNotFoundError: No module named 'lodash',dependency_error,False,high
+AttributeError: 'NoneType' object has no attribute 'length',runtime_error,True,high
+jest test suite failed with 5 errors,test_failure,True,high
+Error: Timeout - Async callback not invoked within 3447ms,test_failure,True,high
+IndexError: list index out of range,runtime_error,True,medium
+Test failed: expected 5 but received 4,test_failure,True,high
+Error: Missing required environment variable NODE_ENV,config_error,False,high
+Error reading config: YAML parse error at line 157,config_error,False,medium
+1 failing test in user.test.js,test_failure,True,medium
+"Ran 13 tests, 1 failed, 12 passed",test_failure,True,medium
+tsconfig.json: Property 'ServerName' is required,config_error,False,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,high
+ModuleNotFoundError: No module named 'babel',dependency_error,False,high
+SyntaxError: invalid syntax at line 326,syntax_error,True,medium
+SyntaxError: missing class after argument list,syntax_error,True,high
+Could not resolve dependency: peer react@1.0.0 from package,dependency_error,False,medium
+yarn add failed: ESOCKETTIMEDOUT while fetching babel,dependency_error,False,high
+FAIL: test_data_parsing - assertion failed,test_failure,True,high
+Error: getaddrinfo ENOTFOUND db.internal,network_error,False,medium
+IndentationError: expected an indented block at line 262,syntax_error,True,medium
+"SyntaxError: Unexpected token ',' at line 534",syntax_error,True,high
+"Expected: true, Received: 4",test_failure,True,medium
+ParseError: Missing closing bracket 'var' at line 605,syntax_error,True,medium
+503 Service Temporarily Unavailable (nginx),network_error,False,medium
+error: expected ';' before 'return' token at line 352,syntax_error,True,high
+ParseError: Missing closing bracket '{' at line 797,syntax_error,True,high
+16 failing test in user.test.js,test_failure,True,high
+Snapshot does not match stored snapshot for Modal,test_failure,True,medium
+SyntaxError: Unexpected token '}' at line 607,syntax_error,True,high
+✕ renders correctly (1894 ms),test_failure,True,medium
+EADDRINUSE: address already in use :::3000,network_error,False,high
+error: expected 'return' before 'class' token at line 833,syntax_error,True,medium
+AssertionError: Expected true but got 4,test_failure,True,high
+HTTP Error 401: Too Many Requests,network_error,False,high
+ESLint: Parsing error unexpected token ),syntax_error,True,high
+SyntaxError: invalid syntax at line 111,syntax_error,True,medium
+Error: STRIPE_SECRET_KEY is not defined in .env file,config_error,False,medium
+Request failed with status code 500,network_error,False,medium
+composer install failed: django requirements could not be resolved,dependency_error,False,high
+IndentationError: expected an indented block at line 448,syntax_error,True,medium
+Error: connect ECONNRESET 172.16.0.2:80,network_error,False,high
+Kubernetes: ConfigMap compilerOptions not found,config_error,False,high
+ECONNREFUSED: Connection refused at localhost:27017,network_error,False,high
+502 Bad Gateway - upstream prematurely closed connection to github.com,network_error,False,high
+ConfigurationError: Invalid config file format in settings.json,config_error,False,high
+ZeroDivisionError: division by zero,runtime_error,True,high
+SyntaxError: invalid syntax at line 281,syntax_error,True,high
+pip install failed: No matching distribution found for chai==1.0.0,dependency_error,False,medium
+FAILED test_password_validation - AssertionError,test_failure,True,medium
+IndentationError: expected an indented block at line 397,syntax_error,True,high
+SyntaxError: Unexpected token 'const' at line 542,syntax_error,True,medium
+jest test suite failed with 8 errors,test_failure,True,medium
+FAIL src/components/Sidebar.test.js,test_failure,True,high
+SyntaxError: invalid syntax at line 758,syntax_error,True,medium
+FAIL: test_password_validation - assertion failed,test_failure,True,medium
+fetch failed: NetworkError when attempting to fetch resource from registry.npmjs.org,network_error,False,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+SyntaxError: invalid syntax at line 102,syntax_error,True,high
+Uncaught TypeError: user.filter is not a function,runtime_error,True,high
+2 failing test in config.test.js,test_failure,True,high
+ModuleNotFoundError: No module named 'pandas',dependency_error,False,medium
+TypeError: module.join is not a function,runtime_error,True,high
+ValueError: invalid literal for int() with base 10: 'null',runtime_error,True,high
+FAILED test_api_response - AssertionError,test_failure,True,high
+SyntaxError: Unterminated string constant at line 329,syntax_error,True,medium
+DNS lookup failed: SERVFAIL for cache.local,network_error,False,medium
+SyntaxError: invalid syntax at line 576,syntax_error,True,medium
+npm ERR! code ETARGET - version next not found in registry,dependency_error,False,medium
+Request failed with status code 403,network_error,False,high
+SyntaxError: Unterminated string constant at line 832,syntax_error,True,medium
+7 failing test in user.test.js,test_failure,True,high
+✕ renders correctly (363 ms),test_failure,True,medium
+ETIMEDOUT: connection timed out to api.example.com:27017,network_error,False,medium
+504 Gateway Time-out apache,network_error,False,high
+Error reading config: YAML parse error at line 30,config_error,False,high
+"Test failed: expected 5 but received ""world""",test_failure,True,high
+ValueError: invalid literal for int() with base 10: 'true',runtime_error,True,high
+npm WARN deprecated numpy@next has known vulnerabilities,dependency_error,False,high
+gyp ERR! build error during npm install flask,dependency_error,False,medium
+503 Service Temporarily Unavailable (apache),network_error,False,high
+FAIL src/components/Modal.test.js,test_failure,True,medium
+nginx: configuration file test failed in tsconfig.json,config_error,False,medium
+go get: module babel not found,dependency_error,False,medium
+SyntaxError: missing ; after argument list,syntax_error,True,medium
+SyntaxError: missing ( after argument list,syntax_error,True,high
+Error parsing docker-compose.yml: invalid syntax at line 89,config_error,False,medium
+EHOSTUNREACH: No route to host localhost,network_error,False,high
+jest test suite failed with 6 errors,test_failure,True,high
+yarn add failed: ESOCKETTIMEDOUT while fetching mocha,dependency_error,False,medium
+Error: Missing required environment variable MONGODB_URI,config_error,False,high
+ConfigurationError: Invalid config file format in config.json,config_error,False,medium
+SyntaxError: missing ] after argument list,syntax_error,True,medium
+AssertionError [ERR_ASSERTION]: Input A expected to strictly equal input B,test_failure,True,medium
+"ParseError: Missing closing bracket ',' at line 822",syntax_error,True,medium
+SyntaxError: Unterminated string constant at line 738,syntax_error,True,high
+tsconfig.json: Property 'apiKey' is required,config_error,False,high
+Invalid credentials in docker-compose.yml,config_error,False,high
+RangeError: Maximum call stack size exceeded,runtime_error,True,high
+EADDRINUSE: address already in use :::27017,network_error,False,high
+SSH: Connection refused on port 80,network_error,False,high
+Error: getaddrinfo ENOTFOUND github.com,network_error,False,high
+tsconfig.json: Property 'version' is required,config_error,False,high
